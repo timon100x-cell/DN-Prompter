@@ -1,6 +1,6 @@
 # Video bible: Hide
 
-Started: 27 November 2026. Current stage: 1 World.
+Started: 27 November 2026. **30 Nov 2026: setting changed to an abandoned vintage western cinema; the band plays on the cinema screen. Draft script in script-cinema.md. The riverboat locations below are dropped; cowboy outfit, band line-up and Lamp and fog mood stay unless Tim says otherwise.**. Current stage: 1 World.
 
 ## World
 
