@@ -26,7 +26,10 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 
 ### The skeleton cowboy
 
-1 Dec 2026 (cinema version): Tim asked for "the typical Dark Nord cowboy without hair". Using outfit 1 (classic duster: brown leather duster, broken-brimmed dark hat, dark bandana, black gloves, silver sheriff star) with no hair; source and sheet prompts sent. The black outlaw below is kept in cast but is not the current pick unless Tim says so.
+1 Dec 2026 (cinema version): Tim asked for "the typical Dark Nord cowboy without hair". Using outfit 1 (classic duster) with no hair. No sheet made: Tim went straight to shots, text-only. Full description for every prompt he is in (word for word):
+
+`A tall skeleton cowboy with a smooth, intact, weathered bone-white skull, empty dark eye sockets and a full row of teeth, with no hair. He wears a broken-brimmed dark brown leather cowboy hat with a dented crown, a dark bandana knotted around his neck, a long, tattered brown leather duster reaching below his knees with frayed, torn hems, a dark shirt and waistcoat, one silver sheriff star on the left side of his chest, a worn leather gun belt with one holstered revolver on his right hip, black leather gloves, dark trousers and worn brown riding boots.`
+ The black outlaw below is kept in cast but is not the current pick unless Tim says so.
 
 Saved character from `cast/skeleton-cowboy/`. Tim picked a new outlaw outfit for this video (27 Nov 2026), first as a gambler, then changed to all black (see outfit block). Outfit block and sheet come in stage 3.
 
@@ -88,7 +91,7 @@ Band film look line: `Photoreal black-and-white film still with natural surface 
 ### Band saloon stage (black and white)
 
 - **Location block:** `The raised stage of a brand-new western saloon: heavy velvet curtains with gold tassels, a row of round footlights along the front edge, a drum kit at the back center, two amplifiers in wooden cases left and right, one microphone stand front center, a long polished bar with bottles and a big mirror on the left, round tables and bentwood chairs on the polished plank floor, two crystal chandeliers.`
-- **References:** `refs/stage-plate.jpg` (1 Dec 2026; drum stool stands to the right of the kit, fix edit offered).
+- **References:** `refs/stage-plate.jpg` approved 1 Dec 2026 (stool moved behind the kit by edit).
 
 Still to make later: the band's saloon stage.
 
