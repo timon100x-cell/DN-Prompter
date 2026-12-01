@@ -63,7 +63,7 @@ Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Ba
 
 - **Location block:** `The auditorium of an abandoned vintage picture house: rows of torn red velvet seats sloping down to a large white screen set in a carved, gilded frame with torn red curtains pulled to the sides, a small stage in front of the screen, a balcony at the back, and a beam of light from the small square window of the projection booth high in the back wall.`
 - **Must stay:** sloping rows of red seats with one center aisle, the big screen in its gilded frame, torn red curtains at its sides, steps up to the small stage. Projection booth window and balcony are at the back wall, opposite the screen: never in the same frame as the screen (Tim, 1 Dec). No visible projector beam (Grok can't draw it; Tim, 1 Dec): the screen just glows.
-- **References:** master prompt sent 1 Dec.
+- **References:** `refs/auditorium-master.jpg` approved 1 Dec 2026 (third try: regenerated with beam from behind, then beam removed by edit).
 
 Still to make later: backstage corridor with dressing rooms, projection booth stairs and door, the lot behind the cinema with the pickup, the band's saloon stage.
 
