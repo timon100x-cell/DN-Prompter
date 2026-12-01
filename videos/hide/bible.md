@@ -26,6 +26,8 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 
 ### The skeleton cowboy
 
+1 Dec 2026 (cinema version): Tim asked for "the typical Dark Nord cowboy without hair". Using outfit 1 (classic duster: brown leather duster, broken-brimmed dark hat, dark bandana, black gloves, silver sheriff star) with no hair; source and sheet prompts sent. The black outlaw below is kept in cast but is not the current pick unless Tim says so.
+
 Saved character from `cast/skeleton-cowboy/`. Tim picked a new outlaw outfit for this video (27 Nov 2026), first as a gambler, then changed to all black (see outfit block). Outfit block and sheet come in stage 3.
 
 - **Identity block:** `A tall skeleton cowboy with a smooth, intact, weathered bone-white skull and empty dark eye sockets.`
