@@ -11,6 +11,7 @@
 Numbers per section, "band" marks a band shot. About 22 story shots and 13 band shots.
 
 ## Intro (knock knock, breathing)
+- **I0 (opening shot, Tim 1 Dec)** The empty lobby seen from the curtains, all doors closed (start frame: "Lobby, looking at the doors"). In the video the cowboy opens the right-hand door and walks in.
 - **I1** Wide night street of a ghost town. The cinema's flickering marquee has letters missing and reads "Now showing HIDE MOTHERF*CKER". Fog in the street, and the cowboy stands small in the middle, facing it.
 - **I2** Close-up of his gloved fist raised in front of the dusty glass of the front doors, the moment before he knocks.
 - **I3** "Hide who?": extreme close-up of the old projector's lens as it comes on, a beam of light with dust floating in it. Only the machine, never the booth around it.
