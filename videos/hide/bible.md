@@ -76,9 +76,11 @@ Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Ba
 - **Must stay:** doors on the left (stars on the nearest four), costume rack on the right, two lit caged bulbs, coiled rope.
 - **References:** `refs/backstage-corridor-master.jpg` approved 1 Dec 2026 (more doors than the four asked; kept).
 
-Auditorium reverse (looking back at booth window and balcony): first try lost the center aisle; edit sent 1 Dec.
+Auditorium reverse (from the stage looking back at the balcony and the single booth window above it, center aisle under the window): `refs/auditorium-reverse.jpg` approved 1 Dec 2026 (aisle added by edit; walls here are mottled peeling wallpaper).
 
-Still to make later: backstage corridor with dressing rooms, projection booth stairs and door, the lot behind the cinema with the pickup, the band's saloon stage.
+Band film look line: `Photoreal black-and-white film still with natural surface texture, everything in the focal plane sharp. Shot on black-and-white 35mm film with fine grain and deep, rich blacks.`
+
+Still to make later: the lot behind the cinema with the pickup, the band's saloon stage.
 
 ### Plates (camera positions)
 
