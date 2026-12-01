@@ -120,6 +120,8 @@ Record the answer in "Lessons" and update the rule above.
 
 Dated notes from Tim's real results. Newest first.
 
+- 1 Dec 2026 (Hide D1): with no sheet attached and only the text description, the cowboy again came out too big (hat above the door frame) and with two revolvers instead of one. "About as tall as the doors" is too loose: pin size to a landmark edge ("the top of his hat a hand's width below the top of the door frame") and check the revolver count.
+
 - 1 Dec 2026 (Hide): Tim wants shots "super realistic and cinematic". Since quality words do nothing, answer it with camera language in the composition sentence: lens focal length (24mm, 35mm, 50mm, 85mm, macro), depth of field (shallow with the background softly out of focus for close-ups), camera height, and real light sources with their direction. A light beam works best seen up close at its source (a projector lens, a lamp), not across a whole room.
 
 - 1 Dec 2026 (Hide, cinema): Grok cannot draw a projector beam correctly. Asked for a beam from behind the camera, it twice drew a narrow shaft coming in from one side instead of a cone that widens to fill the screen, and in the first try it put the booth window above the screen (the booth is always opposite the screen). Tim dropped the beam: show the screen glowing and leave the beam out, or keep it to a faint haze of light in front of the screen.
