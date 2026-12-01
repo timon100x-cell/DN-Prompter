@@ -45,7 +45,7 @@ Saved character from `cast/skeleton-cowboy/`. Tim picked a new outlaw outfit for
 
 ## Locations
 
-Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Band film: plays on a dead western saloon stage, old worn dark-wood instruments with tarnished metal, shown black and white on the cinema screen. Roles: hooded cloak = singer, undertaker = banjo, bride's gown = electric guitar, black cowboy = bass, knight in closed helm = drums.
+Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Band film: plays on the stage of a brand-new, spotless western saloon (Tim 1 Dec: "not ruined, looking completely new, the contrast with the broken cinema"), old worn dark-wood instruments with tarnished metal, shown black and white on the cinema screen. Roles: hooded cloak = singer, undertaker = banjo, bride's gown = electric guitar, black cowboy = bass, knight in closed helm = drums.
 
 ### Cinema exterior
 
