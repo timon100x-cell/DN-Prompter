@@ -80,7 +80,12 @@ Auditorium reverse (from the stage looking back at the balcony and the single bo
 
 Band film look line: `Photoreal black-and-white film still with natural surface texture, everything in the focal plane sharp. Shot on black-and-white 35mm film with fine grain and deep, rich blacks.`
 
-Still to make later: the lot behind the cinema with the pickup, the band's saloon stage.
+### Back lot
+
+- **Location block:** `The gravel lot behind the cinema: an old 1940s pickup truck in faded dark green with rounded fenders, headlights on, driver's door open, beside the weathered back wall of the cinema with a painted sign, a rusted iron fire escape and a stage door with a small roof and one bare lit bulb.`
+- **References:** `refs/back-lot-master.jpg` (1 Dec 2026; painted wall sign garbled after PICTURE, fix edit sent).
+
+Still to make later: the band's saloon stage.
 
 ### Plates (camera positions)
 
