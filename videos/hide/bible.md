@@ -70,6 +70,12 @@ Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Ba
 - **Location block:** `A narrow, steep wooden staircase leading up to the closed wooden door of the projection booth with a small sign reading "PROJECTION", thin white light leaking around the door, peeling walls, a handrail on the right, one brass wall lamp on the left.`
 - **References:** `refs/booth-stairs-master.jpg` approved 1 Dec 2026 (Tim removed the film reels).
 
+### Backstage corridor
+
+- **Location block:** `A narrow backstage corridor: a long row of dressing room doors along the left wall, the nearest four with large faded gold stars and small round brass-framed windows, a long rack of old costumes with hats on top along the right wall, two caged bulbs lit in the ceiling, exposed pipes, peeling walls, warped floorboards and a coiled rope on the floor.`
+- **Must stay:** doors on the left (stars on the nearest four), costume rack on the right, two lit caged bulbs, coiled rope.
+- **References:** `refs/backstage-corridor-master.jpg` approved 1 Dec 2026 (more doors than the four asked; kept).
+
 Auditorium reverse (looking back at booth window and balcony): first try lost the center aisle; edit sent 1 Dec.
 
 Still to make later: backstage corridor with dressing rooms, projection booth stairs and door, the lot behind the cinema with the pickup, the band's saloon stage.
