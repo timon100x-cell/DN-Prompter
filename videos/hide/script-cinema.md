@@ -13,7 +13,7 @@ Numbers per section, "band" marks a band shot. About 22 story shots and 13 band 
 ## Intro (knock knock, breathing)
 - **I1** Wide night street of a ghost town. The cinema's flickering marquee has letters missing and reads "NOW SHOWING  HIDE". Fog in the street, and the cowboy stands small in the middle, facing it.
 - **I2** Close-up of his bony knuckles raised in front of the dusty glass of the front doors, the moment before he knocks.
-- **I3** "Hide who?": inside the dark booth, the old projector clatters on by itself, the reels turn and the beam cuts through the dust. We see only the machine.
+- **I3** "Hide who?": extreme close-up of the old projector's lens as it comes on, a beam of light with dust floating in it. Only the machine, never the booth around it.
 
 ## Drop (HIDE YOUR ASS MOTHERFUCKER)
 - **D1** From inside the lobby: the front doors burst open, and the cowboy is a black silhouette against the fog with his duster flaring. Start frame: the doors just cracked open.
@@ -44,6 +44,7 @@ Numbers per section, "band" marks a band shot. About 22 story shots and 13 band 
 - **S2** Behind the screen: the band seen in reverse through the thin cloth, and the cowboy's silhouette walking through the projected image.
 - **S3 band** The banjo player's hand on the strings, extreme close-up.
 - **S4 band** The guitarist on the screen.
+- **S5** Close-up of the projector's two big reels turning and the film running through the gate, dust in the light.
 
 ## Verse 2 (backstage)
 - **V2-1** "I see your shadow through the window frame": he looks through the dusty round window of a dressing room door into a mirror ringed with bulbs, with one bulb still lit.
@@ -64,6 +65,7 @@ Numbers per section, "band" marks a band shot. About 22 story shots and 13 band 
 - **F1 band** The film comes back, the full band, and the edges of the image start to bubble and burn.
 - **F2** He climbs the narrow stairs to the projection booth, with the beam flickering behind him.
 - **F3 band** The singer, close, the image melting around him.
+- **F3b** Extreme close-up in the projector gate: the film frame bubbles and burns through, glowing orange, smoke curling up.
 - **F4** At the top of the stairs: the booth door, with the beam's light leaking through the cracks.
 - **F5 band** The whole band image burning away into white light.
 

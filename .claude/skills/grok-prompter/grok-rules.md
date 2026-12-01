@@ -120,6 +120,8 @@ Record the answer in "Lessons" and update the rule above.
 
 Dated notes from Tim's real results. Newest first.
 
+- 1 Dec 2026 (Hide): Tim wants shots "super realistic and cinematic". Since quality words do nothing, answer it with camera language in the composition sentence: lens focal length (24mm, 35mm, 50mm, 85mm, macro), depth of field (shallow with the background softly out of focus for close-ups), camera height, and real light sources with their direction. A light beam works best seen up close at its source (a projector lens, a lamp), not across a whole room.
+
 - 1 Dec 2026 (Hide, cinema): Grok cannot draw a projector beam correctly. Asked for a beam from behind the camera, it twice drew a narrow shaft coming in from one side instead of a cone that widens to fill the screen, and in the first try it put the booth window above the screen (the booth is always opposite the screen). Tim dropped the beam: show the screen glowing and leave the beam out, or keep it to a faint haze of light in front of the screen.
 
 - 27 Nov 2026 (Hide): Tim chose to describe the cowboy fully in text in every prompt and not attach his sheet, so the character takes the scene's light instead of the sheet's studio light. When Tim asks for this, write a detailed description from the approved sheet (every garment, its shape, color and details, hands, skull) into the bible and paste it word for word; the sheet stays as the check reference. Watch whether details drift between shots and record the result here.
