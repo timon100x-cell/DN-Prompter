@@ -50,19 +50,19 @@ Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Ba
 ### Cinema exterior
 
 - **Location block:** `An abandoned vintage western picture house on the dusty main street of a ghost town at night: a two-story false-front building of weathered grey wood with peeling paint, a wide marquee over the entrance ringed with light bulbs, only some of them lit, a glass ticket booth in the center between two pairs of glass double doors, and torn, faded movie posters in frames on either side of the doors.`
-- **Must stay:** the marquee with its bulbs and the letter board reading "NOW SHOWING HIDE", one ticket booth in the center, two pairs of double doors, poster frames left and right, false-front wooden facade.
-- **References:** master prompt sent 1 Dec.
+- **Must stay:** the marquee with its bulbs and the letter board reading "Now showing / HIDE MOTHERF*CKER" (Tim changed it on purpose), Frankenstein poster left, Dracula poster right, one ticket booth in the center, two pairs of double doors, poster frames left and right, false-front wooden facade.
+- **References:** `refs/cinema-exterior-master.jpg` approved 1 Dec 2026.
 
 ### Lobby
 
 - **Location block:** `The lobby of an abandoned vintage picture house: a dusty, patterned red carpet, a candy counter with a glass case along the left wall with an old popcorn machine on top, a ticket-taker's podium in the center, torn western movie posters in frames on the walls, one dusty brass chandelier, and heavy torn red velvet curtains at the back leading into the auditorium.`
 - **Must stay:** candy counter left with the popcorn machine, podium center, curtains at the back, one chandelier.
-- **References:** master prompt sent 1 Dec.
+- **References:** `refs/lobby-master.jpg` approved 1 Dec 2026 (posters on the walls, peeling wallpaper, fog at the curtains).
 
 ### Auditorium
 
 - **Location block:** `The auditorium of an abandoned vintage picture house: rows of torn red velvet seats sloping down to a large white screen set in a carved, gilded frame with torn red curtains pulled to the sides, a small stage in front of the screen, a balcony at the back, and a beam of light from the small square window of the projection booth high in the back wall.`
-- **Must stay:** sloping rows of red seats with one center aisle, the big screen in its gilded frame, torn red curtains at its sides, the balcony, the projector beam from one small square window.
+- **Must stay:** sloping rows of red seats with one center aisle, the big screen in its gilded frame, torn red curtains at its sides, steps up to the small stage. Projection booth window and balcony are at the back wall, opposite the screen: never in the same frame as the screen (Tim, 1 Dec). Looking at the screen, the beam comes from behind the camera.
 - **References:** master prompt sent 1 Dec.
 
 Still to make later: backstage corridor with dressing rooms, projection booth stairs and door, the lot behind the cinema with the pickup, the band's saloon stage.
