@@ -120,6 +120,8 @@ Record the answer in "Lessons" and update the rule above.
 
 Dated notes from Tim's real results. Newest first.
 
+- 1 Dec 2026 (Hide): Tim switched to text-only locations (no location images attached) and attaches only the band line-up for band images. When working this way, write one fixed location sentence per place and paste it word for word in every prompt, and bind band roles to positions in the line-up ("the first figure from the left in Image 1 ... is the singer").
+
 - 1 Dec 2026 (Hide D1): with no sheet attached and only the text description, the cowboy again came out too big (hat above the door frame) and with two revolvers instead of one. "About as tall as the doors" is too loose: pin size to a landmark edge ("the top of his hat a hand's width below the top of the door frame") and check the revolver count.
 
 - 1 Dec 2026 (Hide): Tim wants shots "super realistic and cinematic". Since quality words do nothing, answer it with camera language in the composition sentence: lens focal length (24mm, 35mm, 50mm, 85mm, macro), depth of field (shallow with the background softly out of focus for close-ups), camera height, and real light sources with their direction. A light beam works best seen up close at its source (a projector lens, a lamp), not across a whole room.
