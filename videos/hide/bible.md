@@ -83,7 +83,7 @@ Band film look line: `Photoreal black-and-white film still with natural surface 
 ### Back lot
 
 - **Location block:** `The gravel lot behind the cinema: an old 1940s pickup truck in faded dark green with rounded fenders, headlights on, driver's door open, beside the weathered back wall of the cinema with a painted sign, a rusted iron fire escape and a stage door with a small roof and one bare lit bulb.`
-- **References:** `refs/back-lot-master.jpg` (1 Dec 2026; painted wall sign garbled after PICTURE, fix edit sent).
+- **References:** `refs/back-lot-master.jpg` approved 1 Dec 2026 as is (Tim kept the garbled "PICTURE HOUS..." wall sign).
 
 Still to make later: the band's saloon stage.
 
