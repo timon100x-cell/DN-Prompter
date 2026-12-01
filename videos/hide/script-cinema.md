@@ -1,4 +1,4 @@
-# Hide: video script (draft for timon's OK, 30 Nov 2026)
+# Hide: shot list (approved 1 Dec 2026, updated)
 
 **Setting:** an abandoned vintage western picture house at night in a ghost town. Torn red velvet seats, a balcony, a big screen in a carved proscenium, a projection booth at the back. Look: Lamp and fog (warm amber lamplight and the projector beam against cold blue-grey fog low on the floor).
 
@@ -11,8 +11,8 @@
 Numbers per section, "band" marks a band shot. About 22 story shots and 13 band shots.
 
 ## Intro (knock knock, breathing)
-- **I1** Wide night street of a ghost town. The cinema's flickering marquee has letters missing and reads "NOW SHOWING  HIDE". Fog in the street, and the cowboy stands small in the middle, facing it.
-- **I2** Close-up of his bony knuckles raised in front of the dusty glass of the front doors, the moment before he knocks.
+- **I1** Wide night street of a ghost town. The cinema's flickering marquee has letters missing and reads "Now showing HIDE MOTHERF*CKER". Fog in the street, and the cowboy stands small in the middle, facing it.
+- **I2** Close-up of his gloved fist raised in front of the dusty glass of the front doors, the moment before he knocks.
 - **I3** "Hide who?": extreme close-up of the old projector's lens as it comes on, a beam of light with dust floating in it. Only the machine, never the booth around it.
 
 ## Drop (HIDE YOUR ASS MOTHERFUCKER)
@@ -23,15 +23,15 @@ Numbers per section, "band" marks a band shot. About 22 story shots and 13 band 
 - **V1** He walks through the lobby past the ticket booth and the candy counter. The popcorn machine is still glowing, with fresh popcorn in it. Someone was just here.
 - **V2** "You planted your seed": close-up of fresh footprints in the dust on the lobby carpet, leading to the auditorium curtain, as his boot steps next to them.
 - **V3 band** The banjo player on the screen, full frame.
-- **V4** "Harvest is due": his bony hand pulls aside the heavy torn velvet curtain to the auditorium.
+- **V4** "Harvest is due": his gloved hand pulls aside the heavy torn velvet curtain to the auditorium.
 
 ## Pre-chorus
-- **P1** Wide from the back of the auditorium: rows of torn red seats, the projector beam overhead, and the band playing on the big screen. The cowboy is small at the top of the aisle.
-- **P2** "Ahh the sweet smell of fear": close-up of his skull tilted up into the projector beam, with dust swirling around it.
+- **P1** Wide from the back of the auditorium: rows of torn red seats and the band playing on the big screen. The cowboy is small at the top of the aisle.
+- **P2** "Ahh the sweet smell of fear": close-up of his skull tilted up, sniffing the air, lit by the glow of the screen, with dust swirling around it.
 
 ## Chorus
 - **C1 band** Full band on the screen, seen from the seats, with the carved frame around the screen visible.
-- **C2** He walks down the aisle, a bony hand trailing over the backs of the seats.
+- **C2** He walks down the aisle, a gloved hand trailing over the backs of the seats.
 - **C3 band** The singer, close, full frame.
 - **C4** Low, from between two rows of seats, as if from a hiding spot: his boots in the aisle with fog curling around them.
 
@@ -50,7 +50,7 @@ Numbers per section, "band" marks a band shot. About 22 story shots and 13 band 
 - **V2-1** "I see your shadow through the window frame": he looks through the dusty round window of a dressing room door into a mirror ringed with bulbs, with one bulb still lit.
 - **V2-2** "Your little dog": a rack of old western costumes in the backstage corridor, one empty hanger still swinging.
 - **V2-3** "Your truck's still ticking": outside behind the cinema, an old 1940s pickup truck with its headlights still on and the driver's door open, fog in the beams.
-- **V2-4** "Three minutes": close-up of his bony hand holding an open silver pocket watch on one of his own chains.
+- **V2-4** "Three minutes": close-up of his gloved hand holding an open silver pocket watch.
 
 ## Build
 - **B-1** A row of dressing room doors with faded stars on them, and he knocks on the first one.
@@ -63,14 +63,14 @@ Numbers per section, "band" marks a band shot. About 22 story shots and 13 band 
 
 ## Final chorus (the film burns)
 - **F1 band** The film comes back, the full band, and the edges of the image start to bubble and burn.
-- **F2** He climbs the narrow stairs to the projection booth, with the beam flickering behind him.
+- **F2** He climbs the narrow stairs to the projection booth, with flickering light behind him.
 - **F3 band** The singer, close, the image melting around him.
 - **F3b** Extreme close-up in the projector gate: the film frame bubbles and burns through, glowing orange, smoke curling up.
-- **F4** At the top of the stairs: the booth door, with the beam's light leaking through the cracks.
+- **F4** At the top of the stairs: the booth door, with flickering white light leaking around it.
 - **F5 band** The whole band image burning away into white light.
 
 ## Outro (silence, three knocks, "Remember me?")
-- **O1** His knuckles on the booth door, the moment before the three slow knocks.
+- **O1** His gloved fist at the booth door, the moment before the three slow knocks.
 - **O2** "Remember me?": his skull in the dim light right next to the small square projection window.
 - **O3** The last shot: through the small projection window, two wide human eyes peek out from the dark booth, lit by the flicker of the projector. Hard cut to black.
 
