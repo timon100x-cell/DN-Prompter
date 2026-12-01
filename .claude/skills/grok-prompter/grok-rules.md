@@ -120,6 +120,8 @@ Record the answer in "Lessons" and update the rule above.
 
 Dated notes from Tim's real results. Newest first.
 
+- 1 Dec 2026 (Hide, cinema): Grok cannot draw a projector beam correctly. Asked for a beam from behind the camera, it twice drew a narrow shaft coming in from one side instead of a cone that widens to fill the screen, and in the first try it put the booth window above the screen (the booth is always opposite the screen). Tim dropped the beam: show the screen glowing and leave the beam out, or keep it to a faint haze of light in front of the screen.
+
 - 27 Nov 2026 (Hide): Tim chose to describe the cowboy fully in text in every prompt and not attach his sheet, so the character takes the scene's light instead of the sheet's studio light. When Tim asks for this, write a detailed description from the approved sheet (every garment, its shape, color and details, hands, skull) into the bible and paste it word for word; the sheet stays as the check reference. Watch whether details drift between shots and record the result here.
 
 - 17 Nov 2026 (burned castle): the ruin built detail-first drifted. The throne grew as tall as the towers, too much of the building stayed standing, and burned spikes filled the horizon like a burned forest. Tim asked for "a total view of the castle burned down" first. Rule: make the overview of each story state first and build every detail shot of that state from it (see `locations.md`). Name the background that must stay ("the open meadow beyond, unburnt") and give big props a size against the building.
