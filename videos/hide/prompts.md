@@ -15,3 +15,7 @@ Every prompt that was actually used, newest at the bottom.
 - **Edits used:** none
 - **Saved as:** `...`
 - **Verdict:** approved on [date]
+
+## Hide, 1 Dec 2026
+
+- I3 projector lens close-up (85mm, beam with dust): approved first try, shots/I3.jpg. Projector look: black riveted metal body with worn paint, brass ribbed lens barrel, amber glowing vent slots on the left.
