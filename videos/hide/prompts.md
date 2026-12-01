@@ -20,3 +20,4 @@ Every prompt that was actually used, newest at the bottom.
 
 - I3 projector lens close-up (85mm, beam with dust): approved first try, shots/I3.jpg. Projector look: black riveted metal body with worn paint, brass ribbed lens barrel, amber glowing vent slots on the left.
 - Projector, full view (edit of I3): approved first try, refs/projector-full.jpg. Two reels on top, film strip into the body, pedestal cut off at the bottom edge. Use as reveal target for the I3 camera move or as S5.
+- D2 band master (text-only stage, line-up attached): approved 1 Dec 2026 first try, refs/band-master.jpg. Roles right; drum kit came out simpler (one rack tom, fewer cymbals); band stands nearly in a row.
