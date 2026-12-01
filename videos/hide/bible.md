@@ -65,6 +65,13 @@ Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Ba
 - **Must stay:** sloping rows of red seats with one center aisle, the big screen in its gilded frame, torn red curtains at its sides, steps up to the small stage. Projection booth window and balcony are at the back wall, opposite the screen: never in the same frame as the screen (Tim, 1 Dec). No visible projector beam (Grok can't draw it; Tim, 1 Dec): the screen just glows.
 - **References:** `refs/auditorium-master.jpg` approved 1 Dec 2026 (third try: regenerated with beam from behind, then beam removed by edit).
 
+### Booth stairs
+
+- **Location block:** `A narrow, steep wooden staircase leading up to the closed wooden door of the projection booth with a small sign reading "PROJECTION", thin white light leaking around the door, peeling walls, a handrail on the right, one brass wall lamp on the left.`
+- **References:** `refs/booth-stairs-master.jpg` approved 1 Dec 2026 (Tim removed the film reels).
+
+Auditorium reverse (looking back at booth window and balcony): first try lost the center aisle; edit sent 1 Dec.
+
 Still to make later: backstage corridor with dressing rooms, projection booth stairs and door, the lot behind the cinema with the pickup, the band's saloon stage.
 
 ### Plates (camera positions)
