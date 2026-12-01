@@ -43,19 +43,27 @@ Saved character from `cast/skeleton-cowboy/`. Tim picked a new outlaw outfit for
 
 ## Locations
 
-Structure (Tim, 27 Nov 2026): the hunt goes down the ship deck by deck. Each song section goes one level deeper, rooms get tighter and closer. Proposed map (waiting for Tim's OK):
+Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Band film: plays on a dead western saloon stage, old worn dark-wood instruments with tarnished metal, shown black and white on the cinema screen. Roles: hooded cloak = singer, undertaker = banjo, bride's gown = electric guitar, black cowboy = bass, knight in closed helm = drums.
 
-1. Main deck: grand gaming hall (start of the hunt), private card parlor. Ballroom with stage and torn red curtains on the same deck (band only).
-2. Cabin deck: long hallway with cabin doors.
-3. Engine deck: boiler and engine room.
-4. Cargo hold: the bottom, where the eyes are found.
+### Cinema exterior
 
-### Grand gaming hall
+- **Location block:** `An abandoned vintage western picture house on the dusty main street of a ghost town at night: a two-story false-front building of weathered grey wood with peeling paint, a wide marquee over the entrance ringed with light bulbs, only some of them lit, a glass ticket booth in the center between two pairs of glass double doors, and torn, faded movie posters in frames on either side of the doors.`
+- **Must stay:** the marquee with its bulbs and the letter board reading "NOW SHOWING HIDE", one ticket booth in the center, two pairs of double doors, poster frames left and right, false-front wooden facade.
+- **References:** master prompt sent 1 Dec.
 
-- **Location block:** `The grand gaming hall on the main deck of an old, rotting 1870s riverboat, long abandoned: a long carved mahogany bar along the right wall, a roulette table in the center, five round card tables with torn, faded felt around it, one crooked brass chandelier hanging from the ceiling, and a wide staircase with a broken banister at the back leading down into the dark. Warped, rotting floorboards, peeling water-stained wall panels, curtains in shredded, moth-eaten strips, cobwebs.`
-- **Short anchor:** `the grand gaming hall`
-- **Must stay:** long bar on the right, one roulette table in the center, five round card tables, one crooked chandelier, the wide staircase down at the back. No windows.
-- **References:** master prompt sent 27 Nov.
+### Lobby
+
+- **Location block:** `The lobby of an abandoned vintage picture house: a dusty, patterned red carpet, a candy counter with a glass case along the left wall with an old popcorn machine on top, a ticket-taker's podium in the center, torn western movie posters in frames on the walls, one dusty brass chandelier, and heavy torn red velvet curtains at the back leading into the auditorium.`
+- **Must stay:** candy counter left with the popcorn machine, podium center, curtains at the back, one chandelier.
+- **References:** master prompt sent 1 Dec.
+
+### Auditorium
+
+- **Location block:** `The auditorium of an abandoned vintage picture house: rows of torn red velvet seats sloping down to a large white screen set in a carved, gilded frame with torn red curtains pulled to the sides, a small stage in front of the screen, a balcony at the back, and a beam of light from the small square window of the projection booth high in the back wall.`
+- **Must stay:** sloping rows of red seats with one center aisle, the big screen in its gilded frame, torn red curtains at its sides, the balcony, the projector beam from one small square window.
+- **References:** master prompt sent 1 Dec.
+
+Still to make later: backstage corridor with dressing rooms, projection booth stairs and door, the lot behind the cinema with the pickup, the band's saloon stage.
 
 ### Plates (camera positions)
 
@@ -69,7 +77,7 @@ Structure (Tim, 27 Nov 2026): the hunt goes down the ship deck by deck. Each son
 
 ## Band
 
-Status (1 Dec 2026): NEW band for the cinema version (the Mardi Gras line-up in refs/band-lineup.jpg is dropped; Tim: "make it a scary looking band"). Members Tim named: one in a hooded cloak, one completely in a black cowboy outfit (not the skeleton cowboy), one in a white gown, the drummer in full plate armor. Proposed mapping: guitarist = hooded cloak, singer = white gown, bassist = black cowboy, drummer = plate armor, plus a fifth member on banjo in a black undertaker's suit. Line-up approved 1 Dec 2026 first try as refs/band-lineup.jpg, left to right: hooded cloak (guitar), undertaker in top hat (banjo), white burial gown and veil, barefoot (singer), black cowboy with concho hat, fringed jacket, chaps, spurs (bass), plate armor (drums); closed great helm, no skull visible (edit approved 1 Dec, current refs/band-lineup.jpg). Tim 1 Dec: the one in the white bride's gown is the electric guitarist; the hooded cloak is then the singer (proposed, to confirm). The band is only seen as a black-and-white film on the cinema screen.
+Status (1 Dec 2026): NEW band for the cinema version (the Mardi Gras line-up in refs/band-lineup.jpg is dropped; Tim: "make it a scary looking band"). Members Tim named: one in a hooded cloak, one completely in a black cowboy outfit (not the skeleton cowboy), one in a white gown, the drummer in full plate armor. Proposed mapping: guitarist = hooded cloak, singer = white gown, bassist = black cowboy, drummer = plate armor, plus a fifth member on banjo in a black undertaker's suit. Line-up approved 1 Dec 2026 first try as refs/band-lineup.jpg, left to right: hooded cloak (guitar), undertaker in top hat (banjo), white burial gown and veil, barefoot (singer), black cowboy with concho hat, fringed jacket, chaps, spurs (bass), plate armor (drums); closed great helm, no skull visible (edit approved 1 Dec, current refs/band-lineup.jpg). Tim 1 Dec: the one in the white bride's gown is the electric guitarist; the hooded cloak is the singer (Tim OK, 1 Dec). The band is only seen as a black-and-white film on the cinema screen.
 
 - **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
 - **Stage:** the casino's small lamp-lit stage at the end of the saloon, between red velvet curtains, lamps lit. Stage order: guitarist left, banjo front left, singer front center, bassist right, drummer back center.
