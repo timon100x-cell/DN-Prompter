@@ -66,13 +66,13 @@ Numbers per section, "band" marks a band shot. About 22 story shots and 13 band 
 - **F2** He climbs the narrow stairs to the projection booth, with flickering light behind him.
 - **F3 band** The singer, close, the image melting around him.
 - **F3b** Extreme close-up in the projector gate: the film frame bubbles and burns through, glowing orange, smoke curling up.
-- **F4** At the top of the stairs: the booth door, with flickering white light leaking around it.
+- **F4** At the top of the stairs: the booth door with light leaking around it, and his hat shadow rising up the door.
 - **F5 band** The whole band image burning away into white light.
 
 ## Outro (silence, three knocks, "Remember me?")
 - **O1** His gloved fist at the booth door, the moment before the three slow knocks.
-- **O2** "Remember me?": his skull in the dim light right next to the small square projection window.
-- **O3** The last shot: through the small projection window, two wide human eyes peek out from the dark booth, lit by the flicker of the projector. Hard cut to black.
+- **O2** "Remember me?" (door creaks): from inside the dark booth, his skull in the gap of the slowly opening door.
+- **O3** The last shot: two wide human eyes peek out from the gap between the projector and the wall in the dark booth, lit by its flicker. Hard cut to black.
 
 ## Questions
 1. The band: new scary band (1 Dec): hooded cloak, black cowboy outfit, white gown, drummer in plate armor.
