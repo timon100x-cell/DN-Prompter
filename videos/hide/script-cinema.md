@@ -73,6 +73,6 @@ Numbers per section, "band" marks a band shot. About 22 story shots and 13 band 
 - **O3** The last shot: through the small projection window, two wide human eyes peek out from the dark booth, lit by the flicker of the projector. Hard cut to black.
 
 ## Questions
-1. The band: keep the black Mardi Gras line-up we already made? (recommended)
-2. The film on the screen: (a, recommended) black and white, like an old movie, (b) color
-3. Clues: the dog is left out (only an empty hanger). The pickup truck in V2-3 is a 1940s truck, which matches the cinema's era. OK?
+1. The band: new scary band (1 Dec): hooded cloak, black cowboy outfit, white gown, drummer in plate armor.
+2. The film on the screen: black and white (Tim, 1 Dec).
+3. Clues: no dog (only an empty hanger). V2-3 shows an old 1940s pickup truck behind the cinema for the lyric "Your truck's still ticking in the gravel lot".
