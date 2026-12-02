@@ -29,8 +29,7 @@ ATTACHMENTS
 - "Attach: 1 Band line-up" or "Attach: 1 Band master": use that attached image as Image 1 for that shot only.
 
 RULES THAT ALWAYS APPLY
-- The skeleton cowboy's skull is always smooth and intact: no cracks, fissures, lines, glowing marks or damage of any kind.
-- The cowboy has exactly one revolver, holstered on his right hip. Never two guns.
+- No guns or weapons anywhere: the cowboy carries no revolver, rifle, holster or knife, even though he is a cowboy.
 - Keep the cowboy at the size the prompt gives. When unsure, make him smaller, never bigger.
 - The cowboy is never in the band, and the band never stands in the boat's rooms. The band only appears as a black-and-white film on the cinema screen or in their own spotless saloon.
 - No humans anywhere, except the eyes in the very last shot (O3).
@@ -39,7 +38,7 @@ RULES THAT ALWAYS APPLY
 
 OUTPUT
 - Label each image with its shot code and title, for example "I1: The showboat at the dock".
-- After each image, check it against that shot's "Check:" line. If it clearly fails (cracks on the skull, two revolvers, cowboy too big, wrong band member on an instrument, missing sign text), make it once more and keep the better one.
+- After each image, check it against that shot's "Check:" line. If it clearly fails (a gun on the cowboy, cowboy too big, wrong band member on an instrument, missing sign text), make it once more and keep the better one.
 - At the end, give me a list of all shot codes with "made" or "skipped (DONE)", and mention any shot that still failed its check.
 ```
 

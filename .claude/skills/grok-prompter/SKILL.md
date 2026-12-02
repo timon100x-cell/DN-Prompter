@@ -74,7 +74,7 @@ Be strict about small marks, counts and left/right, because those fail first and
 
 When the same Grok mistake shows up twice, or Tim says something works better, add a dated line to the "Lessons" section at the bottom of `grok-rules.md` and tell Tim in one sentence what you recorded. This is how the tool gets better with every video.
 
-When Tim states a rule about how he wants things done ("never cracks on the skull", "plan first", "no repeated scenes"), write it into the tool in the same turn (into `grok-rules.md` if it is about how prompts are written, otherwise into the stage file it belongs to), not only into notes or memory, so the next video follows it without being told again.
+When Tim states a rule about how he wants things done ("no guns", "plan first", "no repeated scenes"), write it into the tool in the same turn (into `grok-rules.md` if it is about how prompts are written, otherwise into the stage file it belongs to), not only into notes or memory, so the next video follows it without being told again.
 
 ## Saving
 
