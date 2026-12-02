@@ -120,6 +120,8 @@ Record the answer in "Lessons" and update the rule above.
 
 Dated notes from Tim's real results. Newest first.
 
+- 2 Dec 2026 (Hide, gaming hall): a huge interior with a long list of decay words (rotting, torn, peeling, water-stained, broken, cobwebs) plus a 16mm lens from high up and "no people, everything sharp" came out looking like a video game render: every surface covered in the same grime and detail, nothing allowed to be plain or dark. Fix: one or two decay details only, leave big areas plain and in shadow, let the fog soften the distance, use 24-35mm at eye level with the far end softly out of focus.
+
 - 1 Dec 2026 (Hide): Tim switched to text-only locations (no location images attached) and attaches only the band line-up for band images. When working this way, write one fixed location sentence per place and paste it word for word in every prompt, and bind band roles to positions in the line-up ("the first figure from the left in Image 1 ... is the singer").
 
 - 1 Dec 2026 (Hide D1): with no sheet attached and only the text description, the cowboy again came out too big (hat above the door frame) and with two revolvers instead of one. "About as tall as the doors" is too loose: pin size to a landmark edge ("the top of his hat a hand's width below the top of the door frame") and check the revolver count.
