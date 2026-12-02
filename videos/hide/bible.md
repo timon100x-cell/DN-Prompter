@@ -48,7 +48,13 @@ Saved character from `cast/skeleton-cowboy/`. Tim picked a new outlaw outfit for
 
 ## Locations
 
-**2 Dec 2026:** Tim says the (new) lyrics mention the dealer and the boat, so the cinema can't stand alone. Proposed: a rotting showboat with a picture theater on board (exterior = the boat at the dock with the same marquee; lobby, auditorium, backstage, booth, projector stay as rooms inside the boat; new dealer's card room; back lot becomes the dock with the truck at the gangway). Waiting for Tim's OK and the new lyrics.
+**2 Dec 2026:** Tim says the (new) lyrics mention the dealer and the boat, so the cinema can't stand alone. Proposed: a rotting showboat with a picture theater on board (exterior = the boat at the dock with the same marquee; lobby, auditorium, backstage, booth, projector stay as rooms inside the boat; new dealer's card room; back lot becomes the dock with the truck at the gangway). Waiting for Tim's OK on script-showboat.md. Final lyrics saved.
+
+### Gaming hall (showboat)
+
+- **Fixed description:** `The grand gaming hall of an old 1870s Mississippi showboat at night, long abandoned, a tall open space with two tiers of balconies with gilded railings and a wide staircase rising at the back. Rows of card tables with faded green felt fill the floor, with a long dealer's table in the center where cards are still dealt out next to a stack of chips, and large crystal chandeliers hang dark from the ceiling. The gold paint on the railings is worn and a few velvet curtains hang torn, but most of the hall is simply old, dusty and quiet.`
+- **Light:** a few oil lamps with glass chimneys on the tables, large parts in deep shadow, cold blue-grey fog low on the floor softening the back.
+- **References:** `refs/gaming-hall-master.jpg` approved 2 Dec 2026 (second try; first try looked like a game render, see Lessons).
 
 **Method change (Tim, 1 Dec 2026):** no location reference images are attached to shots any more. Each place is described in text, with one fixed location sentence pasted word for word every time, so the places stay as similar as possible. The only reference still attached is the band line-up, for band images. The approved location images stay as the target to check against.
 
