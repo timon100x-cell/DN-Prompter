@@ -19,7 +19,7 @@ RATIO AND QUALITY (every single image, no exceptions)
 - Aspect ratio 16:9 landscape, widescreen like a cinema frame. Never square, never portrait, never 4:3 or 3:2.
 - Resolution 2K (2048 pixels wide or more), the highest resolution and highest quality setting available.
 - Fill the whole 16:9 frame with the picture: no black bars, no borders, no frame, no letterboxing and no split panels.
-- Sharp and detailed in focus, with clean edges, natural textures, correct bony hands and fingers, and no blur, smearing, noise blotches, warped lines or AI artifacts.
+- The subject in focus is sharp and detailed, with clean edges, natural textures and correct bony hands and fingers. Keep the soft background blur where the prompt asks for it, but no motion blur, smearing, noise blotches, warped lines or AI artifacts.
 - Photoreal film still from a high-budget movie, shot on a real cinema camera. Never illustration, painting, cartoon, 3D render or video-game look.
 - If the setting for ratio or quality can't be changed, still compose and deliver the image as 16:9 widescreen at the highest quality.
 
