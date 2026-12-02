@@ -14,7 +14,14 @@ THE PROMPT
 - For each shot, use the text inside the first box under its title as the image prompt, word for word. Do not shorten, summarize, rewrite, translate or "improve" it, and do not add words of your own.
 - The box under "Video:" is NOT part of the image prompt. Ignore it while making images.
 - Ignore the "New chat" and "Check:" lines; they are notes for me.
-- Format for every image: 16:9 landscape, highest quality. Photoreal film still, never illustration, painting, 3D render or video-game look.
+
+RATIO AND QUALITY (every single image, no exceptions)
+- Aspect ratio 16:9 landscape, widescreen like a cinema frame. Never square, never portrait, never 4:3 or 3:2.
+- Resolution 2K (2048 pixels wide or more), the highest resolution and highest quality setting available.
+- Fill the whole 16:9 frame with the picture: no black bars, no borders, no frame, no letterboxing and no split panels.
+- Sharp and detailed in focus, with clean edges, natural textures, correct bony hands and fingers, and no blur, smearing, noise blotches, warped lines or AI artifacts.
+- Photoreal film still from a high-budget movie, shot on a real cinema camera. Never illustration, painting, cartoon, 3D render or video-game look.
+- If the setting for ratio or quality can't be changed, still compose and deliver the image as 16:9 widescreen at the highest quality.
 
 ATTACHMENTS
 - The line above each prompt says what to attach.
