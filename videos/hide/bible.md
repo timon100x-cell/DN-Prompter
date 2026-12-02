@@ -48,6 +48,8 @@ Saved character from `cast/skeleton-cowboy/`. Tim picked a new outlaw outfit for
 
 ## Locations
 
+**2 Dec 2026:** Tim says the (new) lyrics mention the dealer and the boat, so the cinema can't stand alone. Proposed: a rotting showboat with a picture theater on board (exterior = the boat at the dock with the same marquee; lobby, auditorium, backstage, booth, projector stay as rooms inside the boat; new dealer's card room; back lot becomes the dock with the truck at the gangway). Waiting for Tim's OK and the new lyrics.
+
 **Method change (Tim, 1 Dec 2026):** no location reference images are attached to shots any more. Each place is described in text, with one fixed location sentence pasted word for word every time, so the places stay as similar as possible. The only reference still attached is the band line-up, for band images. The approved location images stay as the target to check against.
 
 Cinema version (1 Dec 2026, script OK'd by Tim). Riverboat locations dropped. Band film: plays on the stage of a brand-new, spotless western saloon (Tim 1 Dec: "not ruined, looking completely new, the contrast with the broken cinema"), old worn dark-wood instruments with tarnished metal, shown black and white on the cinema screen. Roles: hooded cloak = singer, undertaker = banjo, bride's gown = electric guitar, black cowboy = bass, knight in closed helm = drums.
