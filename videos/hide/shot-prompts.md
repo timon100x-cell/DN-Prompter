@@ -506,21 +506,21 @@ Check: Four strings, right-handed.
 
 ## Bridge
 
-### BR1: The film has run out: he sits alone
+### BR1: The film has run out: he sits alone (front view)
 
 New chat. 16:9, 2K. No attachments.
 
 ```
-The picture theater on board an old 1870s showboat at night, long abandoned: rows of faded red velvet seats with one center aisle, a small wooden stage with a few steps in front of a large screen in a carved, gilded arched frame with dark red curtains at its sides, dark ornate walls with dim brass wall lamps, and a balcony at the back wall with one small square projection booth window above it. A few seats are torn, but most of the room is simply old, dusty and quiet. Seen from a few rows behind the middle of the seats, the screen glowing blank white. In a seat in the middle of the empty rows, right next to the aisle, sits a tall skeleton cowboy with a weathered bone-white skull, empty dark eye sockets and a full row of teeth, with no hair. He wears a broken-brimmed dark brown leather cowboy hat with a dented crown, a dark bandana knotted around his neck, a long, tattered brown leather duster reaching below his knees with frayed, torn hems, a dark shirt and waistcoat, one silver sheriff star on the left side of his chest, a worn leather belt, black leather gloves, dark trousers and worn brown riding boots. He is seen from behind and slightly to the side, only his hat and shoulders above the seat back, one gloved arm on the armrest, completely still, facing the white screen. The white screen light outlines his hat and shoulders, and fog lies over the empty seats around him. Warm amber wall lamps and the white glow of the screen against cold steel-blue fog and dark red seats. Wide shot at eye level with a 35mm lens, one figure in one scene, the cowboy and the screen sharp. Photoreal film still with natural surface texture, everything in the focal plane sharp. Shot on 35mm film with fine grain and deep, rich blacks.
+The picture theater on board an old 1870s showboat at night, long abandoned: rows of faded red velvet seats with one center aisle, dark ornate walls with dim brass wall lamps, and a balcony at the back wall with one small square projection booth window above it. A few seats are torn, but most of the room is simply old, dusty and quiet. Seen from the front, from just below the stage, looking back over the rows toward the balcony. In a seat in the middle of the third row, right next to the aisle, sits a tall skeleton cowboy with a weathered bone-white skull, empty dark eye sockets and a full row of teeth, with no hair. He wears a broken-brimmed dark brown leather cowboy hat with a dented crown, a dark bandana knotted around his neck, a long, tattered brown leather duster reaching below his knees with frayed, torn hems, a dark shirt and waistcoat, one silver sheriff star on the left side of his chest, a worn leather belt, black leather gloves, dark trousers and worn brown riding boots. He faces the camera, sitting upright and still, both gloved hands resting on the armrests, his hat tilted slightly down so the brim shadows his eye sockets, the duster hanging over the seat edge, his seat the same size as all the others around him. The cold white light of the blank screen behind the camera falls flat on his skull and the front of his duster, the empty seats around him lit the same way, while the back of the room and the balcony sink into darkness with one warm amber lamp glowing, and cold blue fog lies low between the rows. Cold white screen light and warm amber lamplight against steel-blue fog and dark red seats, strong contrast. Medium-wide shot at his eye level with a 50mm lens, one figure in one scene, the cowboy sharp, the rows behind him and the balcony softly out of focus. Photoreal film still with natural surface texture, everything in the focal plane sharp. Shot on 35mm film with fine grain and deep, rich blacks.
 ```
 
 Video:
 
 ```
-He sits completely still. The white screen flickers softly and the fog drifts over the seats. The camera pushes in very slowly.
+He sits completely still, staring straight ahead into the camera. The white light on him flickers softly as if from a film that has run out, and the fog drifts slowly between the seats. The camera pushes in very slowly toward his face.
 ```
 
-Check: Sitting, one figure, blank screen.
+Check: He faces the camera, sitting, normal seat size, one figure, no gun.
 
 ### BR-a: Band: slap bass, close
 
