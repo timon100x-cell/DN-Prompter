@@ -335,10 +335,10 @@ Image 1 is the film: show it from behind the screen, mirrored and dimmer, glowin
 Video:
 
 ```
-He walks slowly from left to right across the glowing cloth and the mirrored band plays on behind it. The cloth ripples slightly. The camera tracks slowly with him.
+The cowboy walks slowly from left to right in front of the hanging screen, his boots heavy on the boards, his duster swaying. Behind him the band keeps playing in the flickering black-and-white film, and the cloth ripples slightly. Fog drifts across the floor. The camera tracks slowly with him.
 ```
 
-Check: Band mirrored, one silhouette.
+Check: (frame approved 2 Dec, he walks in front of the screen.)
 
 ### S3: Band: the fretting hand, extreme close-up
 
@@ -401,10 +401,10 @@ Inside a small, dark cabin on an old showboat: in the foreground on the left sta
 Video:
 
 ```
-The skull in the window slowly tilts to one side, watching. The one bulb on the mirror flickers. The camera pushes slowly toward the door.
+The cowboy stands still beside the door, then slowly turns his skull toward the dressing table and the mirror, searching the room. The one bulb on the mirror flickers and the fog outside the porthole drifts past. The camera pushes in slowly toward him.
 ```
 
-Check: His skull in the window, nobody in the room.
+Check: (frame approved 2 Dec, he stands inside the cabin.)
 
 ### V2-2: "The dealer froze": the abandoned dealer's table
 
