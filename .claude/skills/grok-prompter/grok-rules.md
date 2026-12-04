@@ -121,6 +121,7 @@ Record the answer in "Lessons" and update the rule above.
 
 Dated notes from Tim's real results. Newest first.
 
+- 4 Dec 2026 (Hide, screen close-up): asking for a close-up of a cinema screen "in a carved, gilded frame" made Grok draw a gold picture frame tight around the film, so it read as a painting or mirror. A cinema screen is a flat matte cloth with a plain black border, set back behind the gilded proscenium arch and curtains. For close-ups of an approved wide shot, attach that wide shot as Image 1 and ask Grok to show it from closer, keeping the screen and film unchanged.
 - 2 Dec 2026 (Hide, gaming hall): a huge interior with a long list of decay words (rotting, torn, peeling, water-stained, broken, cobwebs) plus a 16mm lens from high up and "no people, everything sharp" came out looking like a video game render: every surface covered in the same grime and detail, nothing allowed to be plain or dark. Fix: one or two decay details only, leave big areas plain and in shadow, let the fog soften the distance, use 24-35mm at eye level with the far end softly out of focus.
 
 - 1 Dec 2026 (Hide): Tim switched to text-only locations (no location images attached) and attaches only the band line-up for band images. When working this way, write one fixed location sentence per place and paste it word for word in every prompt, and bind band roles to positions in the line-up ("the first figure from the left in Image 1 ... is the singer").
