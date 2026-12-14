@@ -4,12 +4,13 @@ Saved character for Dark Nord. He is always a skeleton. His outfit may change fr
 
 ## Identity block (never changes)
 
-`A tall skeleton cowboy with a smooth, intact, weathered bone-white skull and empty dark eye sockets.`
+`A tall skeleton cowboy with a weathered bone-white skull and empty dark eye sockets.`
 
 Notes:
 
 - He has no skin, lips or eyes, so he never needs an expression sheet. Emotion comes from pose, head tilt and hands.
-- The skull is smooth and intact. No cracks, fissures, fractures or markings of any kind on the skull, ever (Tim, 13 November 2026). Never write those words for the skull.
+- Never describe the skull's surface: no "smooth", "intact", "cracked" or similar. Cracks in the result are fine; the prompt just puts no focus on the skull's surface (Tim, 2 Dec 2026; replaces the 13 Nov no-cracks rule).
+- No guns or weapons: no revolver, gun belt or holster, in any outfit (Tim, 2 Dec 2026).
 - Pose energy: powerful, defiant, in command of the scene. Never passive or slumped unless Tim asks.
 
 ## Outfits
@@ -27,6 +28,12 @@ One sheet per outfit. Add a new entry here whenever Tim approves a new outfit.
 - **Outfit block:** `He wears a homemade crown of rough pine boards brushed with worn gold house paint, with a row of iron nail heads around the band, sitting directly on his skull, with a few long strands of grey hair beneath it, a faded navy-blue padded doublet with a high frayed collar, a heavy knee-length over-robe of faded grey-blue brocade with wide open sleeves and torn, frayed edges, a moth-eaten black fur collar across the shoulders, a heavy chain of dull tarnished brass medallions over the chest, a worn black leather belt, dark trousers, worn black riding boots and black leather gloves.`
 - **Short anchor:** `the skeleton king in his faded blue brocade robe, black fur collar and flaking gold-painted wooden crown`
 - **Sheet:** `royal-robe-sheet.jpg` (approved 13 Nov 2026). Crown prop: `royal-robe-crown.jpg`. Always attach the crown prop too when the crown is close to camera; Grok turns crowns into metal without it.
+
+### Outfit 3: black outlaw (first used in Hide, 27 Nov 2026)
+
+- **Outfit block:** `He wears a weathered black leather cowboy hat with a tall pinched crown, a wide brim curled up at the sides and a braided black leather hatband, sitting directly on his bare skull with no hair, a long black leather duster reaching to his ankles, worn and creased, with a wide collar and frayed hems, a thick black cloth scarf wrapped loosely several times around his neck, a black waistcoat over a black shirt, three thin silver chains hanging in loops from his waistcoat pocket, a worn black leather belt, black trousers and worn black riding boots. His hands are bare bone.`
+- **Short anchor:** `the skeleton cowboy in his long black leather duster, black scarf and pinched black hat`
+- **Sheet:** `black-outlaw-sheet.jpg` (approved 27 Nov 2026, first try). No hair in this outfit.
 
 ## History
 

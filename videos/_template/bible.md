@@ -55,7 +55,7 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 
 Status: not started / no band in this video
 
-- **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
+- **Band identity line:** `a skeleton with a weathered bone-white skull and empty dark eye sockets`
 - **Stage:** [location], [light variant]. Gear: [where the drum kit, amps and microphone stand are]
 - **References:** `refs/band-lineup`, `refs/stage-plate`, `refs/band-master`
 

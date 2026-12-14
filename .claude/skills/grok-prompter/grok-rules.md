@@ -38,7 +38,8 @@ Four to six plain sentences, always in this order. With references attached, the
 - Emotion as something visible: "jaw tight, eyes narrowed", not "angry".
 - Words that must appear in the image go in quotes with their position.
 - Photoreal always. Tim's videos are photoreal film stills, so never drift into illustration words.
-- **Skeleton skulls are smooth and intact.** Write "smooth, intact skull" (or "smooth, clean skull") in every prompt or edit where a skull is in frame, including short focus edits. Never write cracks, fissures, seams, glowing marks or anything similar on the skeleton cowboy, in any video (Tim, 13 Nov 2026). Grok adds hairline cracks and seams on its own in close-ups, so check for them every time. Band members may get soot and ash when the story burns, but no cracks.
+- **Never describe a skull's surface.** Don't write "smooth", "intact", "clean", "cracked", "fissures" or anything similar for any skull, the cowboy's or the band's. Cracks in the result are fine; Tim just doesn't want the prompt to put focus on the skull, because that gets too much (Tim, 2 Dec 2026; replaces the 13 Nov "smooth, intact skull" rule). Don't put skull cracks on a check list either.
+- **No guns or weapons, ever.** No revolver, gun belt, holster, rifle or knife on any character, in any video. They aren't needed for the videos and could trigger Grok's content policy (Tim, 2 Dec 2026). Write a plain "leather belt" instead of a gun belt.
 
 ## Reference images
 
@@ -119,6 +120,19 @@ Record the answer in "Lessons" and update the rule above.
 ## Lessons
 
 Dated notes from Tim's real results. Newest first.
+
+- 4 Dec 2026 (Hide, screen close-up): asking for a close-up of a cinema screen "in a carved, gilded frame" made Grok draw a gold picture frame tight around the film, so it read as a painting or mirror. A cinema screen is a flat matte cloth with a plain black border, set back behind the gilded proscenium arch and curtains. For close-ups of an approved wide shot, attach that wide shot as Image 1 and ask Grok to show it from closer, keeping the screen and film unchanged.
+- 2 Dec 2026 (Hide, gaming hall): a huge interior with a long list of decay words (rotting, torn, peeling, water-stained, broken, cobwebs) plus a 16mm lens from high up and "no people, everything sharp" came out looking like a video game render: every surface covered in the same grime and detail, nothing allowed to be plain or dark. Fix: one or two decay details only, leave big areas plain and in shadow, let the fog soften the distance, use 24-35mm at eye level with the far end softly out of focus.
+
+- 1 Dec 2026 (Hide): Tim switched to text-only locations (no location images attached) and attaches only the band line-up for band images. When working this way, write one fixed location sentence per place and paste it word for word in every prompt, and bind band roles to positions in the line-up ("the first figure from the left in Image 1 ... is the singer").
+
+- 1 Dec 2026 (Hide D1): with no sheet attached and only the text description, the cowboy again came out too big (hat above the door frame) and with two revolvers instead of one. "About as tall as the doors" is too loose: pin size to a landmark edge ("the top of his hat a hand's width below the top of the door frame") and check the revolver count.
+
+- 1 Dec 2026 (Hide): Tim wants shots "super realistic and cinematic". Since quality words do nothing, answer it with camera language in the composition sentence: lens focal length (24mm, 35mm, 50mm, 85mm, macro), depth of field (shallow with the background softly out of focus for close-ups), camera height, and real light sources with their direction. A light beam works best seen up close at its source (a projector lens, a lamp), not across a whole room.
+
+- 1 Dec 2026 (Hide, cinema): Grok cannot draw a projector beam correctly. Asked for a beam from behind the camera, it twice drew a narrow shaft coming in from one side instead of a cone that widens to fill the screen, and in the first try it put the booth window above the screen (the booth is always opposite the screen). Tim dropped the beam: show the screen glowing and leave the beam out, or keep it to a faint haze of light in front of the screen.
+
+- 27 Nov 2026 (Hide): Tim chose to describe the cowboy fully in text in every prompt and not attach his sheet, so the character takes the scene's light instead of the sheet's studio light. When Tim asks for this, write a detailed description from the approved sheet (every garment, its shape, color and details, hands, skull) into the bible and paste it word for word; the sheet stays as the check reference. Watch whether details drift between shots and record the result here.
 
 - 17 Nov 2026 (burned castle): the ruin built detail-first drifted. The throne grew as tall as the towers, too much of the building stayed standing, and burned spikes filled the horizon like a burned forest. Tim asked for "a total view of the castle burned down" first. Rule: make the overview of each story state first and build every detail shot of that state from it (see `locations.md`). Name the background that must stay ("the open meadow beyond, unburnt") and give big props a size against the building.
 - 16 Nov 2026 (intro I1): a landmark left out of the prompt is left out of the image. The bridge vanished because the prompt did not name it. Every prompt of a location names its "must stay" landmarks from the bible, even when the location image is attached.

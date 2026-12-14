@@ -78,7 +78,7 @@ Compare the image with the prompt and with the master images it was built from, 
 1. **Same place.** Every item on the location's "must stay" line, one by one: shape and count of towers, roofs, doors, windows, the bridge, how big the door is next to a person. If the place was rebuilt, it is a regenerate, however good it looks.
 2. **Every named landmark present.** Anything the shot needs that is missing (a bridge, a moat) fails.
 3. **Same props.** Big props match their earlier shots in shape and size (the throne keeps its shape; it is smaller than the gate).
-4. **Character matches the sheet:** marks, side, headwear, garments. Skulls smooth and intact.
+4. **Character matches the sheet:** marks, side, headwear, garments.
 5. **Facing and eyeline.** A character who talks to, looks at or reaches for something faces it.
 6. **Scale.** The character's size against the landmark named in the prompt.
 7. **Light from the scene, not the studio.** The character has the scene's light and a shadow on the ground. A close-up has the same light as the wide shot it came from.

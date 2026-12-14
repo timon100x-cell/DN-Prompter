@@ -39,7 +39,7 @@ Their instrument does the rest. Propose these differences yourself in the summar
 
 ## What goes into the bible
 
-- **Band identity line**, shared by every member, word for word: `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`. No cracks, fissures or markings on any skull unless Tim asks.
+- **Band identity line**, shared by every member, word for word: `a skeleton with a weathered bone-white skull and empty dark eye sockets`. Never describe the skull's surface (no smooth, intact, cracked or similar).
 - Per member: a **member block** (build, headwear, garments with material and color), the **instrument**, **handedness**, **stage position** (left, center, right, back) and a **short anchor** of about ten words.
 - Per instrument: an **instrument block** with counts. Use these numbers unless Tim's instrument differs:
   - Electric guitar: six strings, six tuning pegs, one neck.
@@ -56,7 +56,7 @@ Every reference prompt follows `grok-rules.md` and ends with the video's look li
 One new image of the whole band standing side by side on the plain light grey background, even light, no instruments, full body, same scale. This is approved first because it shows whether the members are different enough from each other, and it lets the whole band count as one reference later.
 
 ```
-[Number] skeletons stand side by side facing the camera in neutral poses, arms relaxed at their sides, each visible from skull to boots. Each has a smooth, intact, weathered bone-white skull and empty dark eye sockets. From left to right: [member 1 block]; [member 2 block]; [member 3 block]; ... Soft, even studio light from the front with no hard shadows. Plain light grey background. Wide full-body shot at eye level, all [number] figures at the same scale with clear gaps between them, everything sharp. [Look line]
+[Number] skeletons stand side by side facing the camera in neutral poses, arms relaxed at their sides, each visible from skull to boots. Each has a weathered bone-white skull and empty dark eye sockets. From left to right: [member 1 block]; [member 2 block]; [member 3 block]; ... Soft, even studio light from the front with no hard shadows. Plain light grey background. Wide full-body shot at eye level, all [number] figures at the same scale with clear gaps between them, everything sharp. [Look line]
 ```
 
 List the members left to right in their stage order, drummer last. More than five members: make two line-ups.
@@ -153,7 +153,6 @@ Use the checklist in `shots.md`, and check these first, because they fail most:
 - Drum kit pieces match the instrument block, and the drummer is seated.
 - Handedness matches the bible in every guitar and bass shot.
 - The right number of members, each matching the line-up: headwear, garment, color accent.
-- Smooth, intact skulls.
 - Gear stands where the stage plate puts it.
 - The skeleton cowboy is not in the frame.
 - Only members who would really be in view from this camera, the others softly out of focus. Nobody added who stands outside the view (the singer does not belong in a drummer shot from the front).
