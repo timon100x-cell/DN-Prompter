@@ -92,16 +92,79 @@ Tim's stills become the first frame of a Grok video clip, so every shot prompt d
 
 Tim animates every approved start frame in Grok video and wants a short video prompt with each shot (decided 19 Nov 2026). Hand it over below the image prompt, in its own code block, labelled "Video:".
 
-- **Only what moves.** The start frame already sets the place, people, light and look. Do not describe them again.
-- **Two or three short sentences:** what the subject does, what moves in the scene (fog, smoke, flames, candles, dust), and one camera move ("The camera pushes in slowly", "holds still", "slides sideways"). One camera move per clip.
-- **Sized to the clip.** Write for the clip length in the song map (usually 4 to 5 seconds), so one action, not a sequence.
-- **Skeletons move little.** A moving skull tends to grow cracks and extra details, so the king stays still or makes one slow movement; his menace comes from stillness. Band players can play with energy, since their skulls are often small in frame or soft.
+Video rules last checked: 14 December 2026, against xAI's video docs (Video 1.5; docs.grok.com, updated 9 Dec 2026) and creator tests (Kuro, BDevs, Quasa) and guides (Replicate, fal.ai, Elser, Ashford, JXP, Scenario, Morphic). xAI publishes no video prompting guide. Full research with sources: "Grok Imagine video prompting: what works" (https://claude.ai/artifact/3QLN2CmmscqkkDR3UB8MXL). If this date is more than about two months old, or clips suddenly behave differently (a new video model was reported rolling out in December 2026), tell Tim and offer to re-check.
+
+### Writing a video prompt
+
+- **Only what changes.** The start frame already sets the place, people, light and look. Do not describe them again: it steals weight from the motion and can restage the scene.
+- **Two to four short sentences, in this order:**
+  1. The main action and where it ends: who moves, how hard, which way, and where it stops ("The horse walks steadily toward the camera and stops two steps from the lens").
+  2. The camera: one named move, or a locked camera (see "Camera words").
+  3. What reacts: dust, fog, smoke, flames, candles, coat, the horse's tail.
+
+  Text placed early tends to happen early, and the first 20 to 30 words weigh most. A camera instruction at the very end tends to be ignored.
+- **Strength words set the energy:** "slams", "races", "barely sways". Without them Grok picks a middle speed and the motion looks flat. "Then" makes a second beat.
+- **End states, not amounts.** "Pushes in until his hat fills the frame", not "pushes in slightly". Amounts drift: a push-in asked to stay under 3 percent came out at about 20 percent. In a video prompt, never write "slightly", "subtle" or percentages.
+- **Say it positively.** "The camera stays locked", not "no zoom". Negations are often ignored and can plant the very thing.
+- **Big, readable actions.** Big, familiar gestures happen even unasked; small, unusual ones (a glance, a quarter turn) are skipped or overdone. Make the key action of a shot big enough to read.
+- **Name what keeps its shape** when it matters: "his hat, bandana and duster stay exactly as in the first frame."
+- **Hands:** start before the hand touches something and end after it lets go. Fiddly handling in one clip fails.
+- **Skeletons move little.** A skull that moves a lot drifts away from the sheet and grows extra details, so the king stays still or makes one slow movement; his menace comes from stillness. Band players can play with energy, since their skulls are often small in frame, soft or masked. Lock the camera on skull and face close-ups.
+- **Band rhythm:** describe the feel of the playing in words ("slow heavy strokes", "fast pounding rhythm"). Tim picks the take whose strokes sit best on the beat.
 - **Lighting changes are allowed** when the start frame prepares them (a faint glow that grows as torches come closer).
-- **No new subjects appearing out of nothing.** If something must appear (a skull in a hatch), it should already be in the start frame, or Grok invents it and it will not match the sheet.
+- **No new subjects appearing out of nothing.** If something must appear (a skull in a hatch), it should already be in the start frame, or Grok invents it and it will not match the sheet. Whatever a camera move reveals is invented too.
+- **One shot per clip.** Grok cannot be told to cut: "hard cut" lines turn into cross-fades or merged shots. Cuts happen in the edit.
+- **No lettering that appears or changes** during a clip; letters drift. Text is added in the edit.
+
+### Camera words
+
+One named move per clip, in the first or second sentence. Without an instruction Grok usually keeps the camera still, but a slow zoom can creep in, so lock it on purpose.
+
+| Want | Write |
+| --- | --- |
+| Locked | "Locked camera, fixed framing." This replaces our older "the camera holds still". "Stable camera" and "steady shot" reportedly do not lock it. |
+| In | "Slow push-in toward [subject]". Goes further than asked, so leave room at the frame edges. |
+| Out | "Slow pull-back, revealing [what]". |
+| Sideways | "The camera drifts slowly to the left". |
+| Follow | "Tracking shot alongside [subject]", "handheld tracking shot following [subject]". |
+| Around | "Slow orbit around [subject]". The hidden side is invented. |
+| Up | "Crane up", "tilt up to [subject]". |
+| From the air | "Aerial push-in toward [subject]". |
+| Energy | "Handheld camera", "fast tracking shot, strong motion blur". A locked camera on a fast rider reads slower. |
+| Slow motion | Open the prompt with "Slow-motion shot," (best for dust, ash, sparks and water). |
+
+Keep the shot size within a clip: a jump in distance can turn into a cut or a cross-fade.
+
+### Timing and clip length
+
+Grok reads time stamps ("0-3s: ...") and keeps the beats in order, but not the exact times. In tests, simple changes landed within about a second, body movements up to 2.5 seconds late, and every later beat was pushed back. Time stamps set the order, not the second.
+
+- **4 to 6 seconds** (most shots): one action, at most a second beat joined with "then", and a hold. No time stamps.
+- **8 to 15 seconds:** two or three time-stamped beats of at least 2 seconds each, camera first: "Locked camera, fixed framing. 0-3s: ... 3-7s: ... 7-10s: ...". A turn or a few steps takes about 2 seconds.
+- **End on one thing.** With two actions in the last beat, Grok performs the first and settles.
+- **Grok fits the action to the clip length.** Suggest the length the action needs plus about a second, so the edit can trim the slow start or the settle.
+- **A single hit needs no time stamp.** Tim slides the clip onto the beat in the edit.
+
+### Pinned frames for exact moments
+
+When a moment must land exactly (two events on two different beats, a tower falling on the drop), pin pictures instead of writing times:
+
+1. Make the extra picture as an edit of the approved start still, so only what should change differs (xAI's own advice).
+2. In Video mode, Tim attaches the start still as First frame and the new picture as Last frame, or pins it as a keyframe at the second it must happen (paid plans; up to four keyframes, on a one-third-second grid).
+3. The video prompt then describes only the motion between the pictures and the camera.
+
+Clips with a pinned last frame or keyframes come out at 720p at most; the app can upscale them to 1080p. Say which shots use this method and give the edit prompt for each extra picture.
 
 ### Lip-sync
 
-For a singing shot, write a longer prompt (5 to 8 sentences): the start frame, the exact words in quotes, how long they take ("from 'The' to 'eyes' over the full 10 seconds"), how the jaw moves on the long vowels, the delivery (theatrical, dramatic, with bravura), and what the band and room do around him. Tell Tim to set the clip length to match the line. Grok cannot hear the song, so the mouth only roughly follows the words; long open vowels make it easier to line up in the edit. For another tool (for example Suno video), ask whether it has a separate lyrics field and keep the words there if it does.
+For a singing shot, keep Grok's audio on, because the lip-sync comes from the speech Grok generates with the picture.
+
+- One short line per clip, the exact words in quotes, with a time mark for its start: "At 1s he sings into the microphone: '...'". Split a long line over two clips instead of one long clip.
+- The singer faces a locked camera with the mouth clearly in frame. Then say how the jaw moves on the long vowels, the delivery (theatrical, dramatic, with bravura), and what the band and room do around him.
+- Tell Tim to set the clip length to match the line. Grok cannot hear the song and offers only preset voices, so the mouth only roughly follows the words; long open vowels make it easier to line up in the edit. Lip-sync from a start frame is weaker than from text alone, so plan extra tries.
+- For another tool (for example Suno video), ask whether it has a separate lyrics field and keep the words there if it does.
+
+Other shots need no sound line, since Tim's song replaces Grok's audio. If a jaw moves when it should not, say silence twice: in the action ("he stays silent, jaw still") and as sound ("Sound: wind only, no speech").
 
 ## Instruments and hands
 
@@ -117,6 +180,7 @@ Record the answer in "Lessons" and update the rule above.
 1. Settled (King of Nothing, Nov 2026): "Image 1", "Image 2" wording in the order of attachment works.
 2. Short anchor or full character block when a sheet is attached? Test the same shot both ways once and keep the winner.
 3. Whole sheet as one reference, or a cropped single view? Start with the whole sheet.
+4. Time stamps versus pinned frames on our own clips: run the test kit in the video research doc (plain 6 s, timed 8 s, and timed with a pinned last frame, on one approved still) and record how far each beat landed from its mark.
 
 ## Lessons
 

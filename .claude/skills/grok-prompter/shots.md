@@ -14,6 +14,7 @@ Before writing, check that every plate and story-state overview the section need
 - Use the plain names from the bible's reference table for attachments, exactly as they appear on the gallery page. Never "picture A" or "your result of clip 6" without also giving the name to save it under.
 - **Up to three shots go in the chat message. More than three go in a file** in the project files folder (`/mnt/project-files/<video>/<section>-prompts.md`), attached to a short message that says where to start and which shots depend on others. Keep the file in step: when a prompt changes, update the file and say so.
 - Say which shots depend on another result ("make 17 before 18, because 18 is built on it").
+- A shot that must land an exact moment also gets its end picture: the edit prompt for it and how to attach it in Video mode (see "Pinned frames" in `grok-rules.md`).
 
 ## Matching results to shots
 
