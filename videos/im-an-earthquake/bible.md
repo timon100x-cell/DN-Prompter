@@ -50,7 +50,7 @@ Main street must stay: two rows of two-story wooden false-front buildings with c
 
 ## Band
 
-Status: line-up references in progress (14 Dec 2026). Six skeletons, each a different frontier type (timon: dress B). Full band plays mostly inside the mine from his youth (timon, 14 Dec, replaces the main street stage): a dark, huge mine cavern, fog low to the ground, lit by torches. Keep it big and cinematic, not a cramped tunnel. Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
+Status: line-ups A and B approved 14 Dec 2026; next mine cavern, instruments, stage plate, band master. Six skeletons, each a different frontier type (timon: dress B). Full band plays mostly inside the mine from his youth (timon, 14 Dec, replaces the main street stage): a dark, huge mine cavern, fog low to the ground, lit by torches. Keep it big and cinematic, not a cramped tunnel. Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
 
 - **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
 - **Stage:** the mine cavern (location 6). Gear positions set on the stage plate.
@@ -70,6 +70,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/band-lineup-b.jpg` | Band line-up B | banjo, accordion, drummer: clothing and heads (drummer keeps a small star badge on his vest) |
 | `refs/band-lineup-a.jpg` | Band line-up A | singer, guitarist, bassist: clothing and heads |
 | `refs/boy-sheet.jpg` | Boy sheet | his look in every flashback shot |
 | `refs/boy-source.jpg` | Boy source | front view for the sheet |
