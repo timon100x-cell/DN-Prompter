@@ -12,6 +12,7 @@ Every prompt that was actually used, newest at the bottom.
 ```
 
 - **Video prompt:** `...`
+- **Video frames:** first frame only (or the Last frame or keyframe pictures used)
 - **Edits used:** none
 - **Saved as:** `...`
 - **Verdict:** approved on [date]

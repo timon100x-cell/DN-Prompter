@@ -35,11 +35,13 @@ Skeletons have no faces, so members are told apart only by what is on and around
 - one color accent from the video's palette
 - build (tall and narrow, broad, short)
 
-Their instrument does the rest. Propose these differences yourself in the summary after the questions and let Tim adjust.
+Their instrument does the rest.
+
+Faces do not have to show (Tim, 14 Dec 2026). Members may hide their skulls completely behind masks, helmets or wraps; bone hands are enough to show they are skeletons. Do not assume every skull must be visible, and ask Tim which members, if any, show their face. Don't show bare ribcages by default either: in I'm an Earthquake only the singer shows his ribs. Propose these differences yourself in the summary after the questions and let Tim adjust.
 
 ## What goes into the bible
 
-- **Band identity line**, shared by every member, word for word: `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`. No cracks, fissures or markings on any skull unless Tim asks.
+- **Band identity line**, shared by every member, word for word: `a skeleton with a weathered bone-white skull and empty dark eye sockets`. Never describe the skull's surface (no smooth, intact, cracked or similar).
 - Per member: a **member block** (build, headwear, garments with material and color), the **instrument**, **handedness**, **stage position** (left, center, right, back) and a **short anchor** of about ten words.
 - Per instrument: an **instrument block** with counts. Use these numbers unless Tim's instrument differs:
   - Electric guitar: six strings, six tuning pegs, one neck.
@@ -56,7 +58,7 @@ Every reference prompt follows `grok-rules.md` and ends with the video's look li
 One new image of the whole band standing side by side on the plain light grey background, even light, no instruments, full body, same scale. This is approved first because it shows whether the members are different enough from each other, and it lets the whole band count as one reference later.
 
 ```
-[Number] skeletons stand side by side facing the camera in neutral poses, arms relaxed at their sides, each visible from skull to boots. Each has a smooth, intact, weathered bone-white skull and empty dark eye sockets. From left to right: [member 1 block]; [member 2 block]; [member 3 block]; ... Soft, even studio light from the front with no hard shadows. Plain light grey background. Wide full-body shot at eye level, all [number] figures at the same scale with clear gaps between them, everything sharp. [Look line]
+[Number] skeletons stand side by side facing the camera in neutral poses, arms relaxed at their sides, each visible from skull to boots. Each has a weathered bone-white skull and empty dark eye sockets. From left to right: [member 1 block]; [member 2 block]; [member 3 block]; ... Soft, even studio light from the front with no hard shadows. Plain light grey background. Wide full-body shot at eye level, all [number] figures at the same scale with clear gaps between them, everything sharp. [Look line]
 ```
 
 List the members left to right in their stage order, drummer last. More than five members: make two line-ups.
@@ -72,6 +74,9 @@ Create a character sheet of only the [second] figure from the left, alone, on th
 If Grok cannot isolate one figure, ask Tim to crop that member out of the line-up and use the crop as the source for the sheet. Check each sheet with the checklist in `characters.md`.
 
 ### 3. Instruments
+
+Optional. Tim (14 Dec 2026): no need to generate the instruments separately; small differences between shots are fine. Skip this step unless he asks or an instrument keeps coming out wrong. Write the instruments with their counts in the band master prompt instead.
+
 
 One clean image per different instrument, alone on the plain light grey background, whole instrument in frame, counts stated. The drum kit is one image. For instruments built in an unusual material, describe how they were built (see Lessons in `grok-rules.md`).
 
@@ -121,7 +126,7 @@ The band master and the first band images are numbered B1, B2 and so on. Once th
 Focus edit template:
 
 ```
-Focus on the [member] playing [his instrument with its count, e.g. the five-string banjo] with passion, [one pose detail], sharp and frozen with no motion blur. [Who else is visible from this angle, softly out of focus, or "Only the [member] is in the frame".] Keep his skull smooth and clean, and keep his clothes, the instrument, the room and the light as they are.
+Focus on the [member] playing [his instrument with its count, e.g. the five-string banjo] with passion, [one pose detail], sharp and frozen with no motion blur. [Who else is visible from this angle, softly out of focus, or "Only the [member] is in the frame".] Keep his clothes, the instrument, the room and the light as they are.
 ```
 
 **A new story state means a new band master.** When the story changes the stage (the ballroom burns, the morning after), make the empty stage in that state first, then edit the band master into it ("the band burned and covered in ash"). Every band shot in that part of the song is then a focus edit of that new master.
@@ -153,7 +158,6 @@ Use the checklist in `shots.md`, and check these first, because they fail most:
 - Drum kit pieces match the instrument block, and the drummer is seated.
 - Handedness matches the bible in every guitar and bass shot.
 - The right number of members, each matching the line-up: headwear, garment, color accent.
-- Smooth, intact skulls.
 - Gear stands where the stage plate puts it.
 - The skeleton cowboy is not in the frame.
 - Only members who would really be in view from this camera, the others softly out of focus. Nobody added who stands outside the view (the singer does not belong in a drummer shot from the front).
