@@ -9,9 +9,9 @@ Saved character for Dark Nord. He is always a skeleton. His outfit may change fr
 Notes:
 
 - He has no skin, lips or eyes, so he never needs an expression sheet. Emotion comes from pose, head tilt and hands.
-- Never describe the skull's surface at all: not smooth, not intact, not cracked (Tim, 2 Dec 2026, replaces the 13 Nov rule). Cracks are fine if Grok adds them; just don't put focus on them.
+- Never describe the skull's surface: no "smooth", "intact", "cracked" or similar. Cracks in the result are fine; the prompt just puts no focus on the skull's surface (Tim, 2 Dec 2026; replaces the 13 Nov no-cracks rule).
 - Never mention his height or size (no "tall", no "normal height"); just "a skeleton cowboy" (Tim, 10 Dec 2026).
-- No guns or revolvers in any prompt (Tim, 2 Dec 2026).
+- No guns or weapons: no revolver or gun belt in any outfit (Tim, 2 Dec 2026). An empty holster is allowed only when Tim picks one, as in outfit 4.
 - Pose energy: powerful, defiant, in command of the scene. Never passive or slumped unless Tim asks.
 
 ## Outfits
@@ -30,7 +30,13 @@ One sheet per outfit. Add a new entry here whenever Tim approves a new outfit.
 - **Short anchor:** `the skeleton king in his faded blue brocade robe, black fur collar and flaking gold-painted wooden crown`
 - **Sheet:** `royal-robe-sheet.jpg` (approved 13 Nov 2026). Crown prop: `royal-robe-crown.jpg`. Always attach the crown prop too when the crown is close to camera; Grok turns crowns into metal without it.
 
-### Outfit 3: dust-caked duster (first used in I'm an Earthquake, 14 Dec 2026)
+### Outfit 3: black outlaw (first used in Hide, 27 Nov 2026)
+
+- **Outfit block:** `He wears a weathered black leather cowboy hat with a tall pinched crown, a wide brim curled up at the sides and a braided black leather hatband, sitting directly on his bare skull with no hair, a long black leather duster reaching to his ankles, worn and creased, with a wide collar and frayed hems, a thick black cloth scarf wrapped loosely several times around his neck, a black waistcoat over a black shirt, three thin silver chains hanging in loops from his waistcoat pocket, a worn black leather belt, black trousers and worn black riding boots. His hands are bare bone.`
+- **Short anchor:** `the skeleton cowboy in his long black leather duster, black scarf and pinched black hat`
+- **Sheet:** `black-outlaw-sheet.jpg` (approved 27 Nov 2026, first try). No hair in this outfit.
+
+### Outfit 4: dust-caked duster (first used in I'm an Earthquake, 14 Dec 2026; its bible calls it outfit 3)
 
 - **Outfit block:** `He wears a sun-faded wide-brimmed tan cowboy hat with a sweat-stained band, a torn ankle-length duster of heavy tan canvas with a ragged hem, a faded rust-red bandana knotted around his neck, a grey work shirt under a dark brown vest, a brown leather belt with an empty leather holster on his right hip, dark trousers and scuffed brown leather boots, all coated in a layer of pale canyon dust.`
 - **Short anchor:** `the skeleton cowboy in his dust-caked torn tan duster, rust-red bandana and sun-faded hat`
