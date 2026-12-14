@@ -1,4 +1,4 @@
-# I'm an Earthquake: shot plan (draft for timon's OK)
+# I'm an Earthquake: shot plan (approved by timon, 14 Dec 2026)
 
 49 clips of about 4 to 5 seconds. B = band shot in the mine cavern (a short focus edit of the Band master). Every setup appears once.
 Time runs golden hour → dusk → night → dawn as the town falls.
