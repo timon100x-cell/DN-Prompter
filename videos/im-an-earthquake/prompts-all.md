@@ -743,3 +743,60 @@ The empty rocking chair rocks back and forth twice, then comes to rest. Locked c
 ```
 Cut on the song's final hit at 3:31.
 Check: the chair is empty, nobody in the scene.
+
+
+# Extra shots (14 Dec afternoon, band-only direction)
+
+timon is now trying a band-only version of the video; these prompts need no attachments.
+
+---
+
+## X1 · Singer's boots walking toward the mine (opening)
+
+New chat. 16:9, 2K. No attachments.
+```
+Close-up from behind at ground level of a skeleton rock singer's two black lace-up combat boots, scuffed and worn, and the lower legs of his tight black leather trousers, with a silver chain hanging down beside his right knee and a sliver of bare bone visible at one ankle above the boot. One boot is planted on the rocky red ground of an open canyon floor and the other is lifted at the heel in mid-step, walking away from the camera. Far ahead in the background, at the foot of a tall red rock face, stands the entrance of a mine: a dark opening framed by thick rough-cut timber posts and a heavy beam across the top, with orange torchlight glowing deep inside and a thin trail of white fog creeping out over the ground toward him. Night, cold blue moonlight from above on the rocks and his boots, the only warm light the orange glow from the distant mine entrance. Cold blue moonlight and dark red rock against the small warm orange glow of the mine. Low close-up with the lens just above the ground, the boots sharp, the mine entrance small and softly out of focus in the background, only his legs in the frame. Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.
+```
+**Video:** (5 s clip)
+```
+He walks steadily toward the distant mine entrance, his heavy boots stamping down on the rocky ground. Tracking shot following low behind his boots. Dust lifts with each step and the chain swings at his knee.
+```
+
+---
+
+## X2 · Singer walks through the narrow mine tunnel
+
+New chat. 16:9, 2K. No attachments.
+```
+A skeleton rock singer walks toward the camera through a narrow mine tunnel, mid-stride, one boot forward. He has a weathered bone-white skull with empty dark eye sockets, long wild black hair falling past his shoulders, and round black welding goggles over his eye sockets. He wears a cropped black leather biker jacket with silver spikes on both shoulders, open over his bare ribs, tight black leather trousers with silver chains hanging at his waist, and scuffed black lace-up combat boots, his bare bone hands loose at his sides. The tunnel is cut through red rock, held up by a row of rough-cut timber frames, each with two posts and a beam overhead, receding behind him into darkness, with a pair of iron rails along the floor and torches in iron brackets on the walls every few frames. Orange torchlight falls on him from both sides, catching the spikes, goggles and chains, with white fog drifting low along the floor around his boots, the tunnel behind him fading to black. Orange torchlight on bone and black leather against dark red rock and black shadow. Medium-wide shot at chest height from straight ahead, the tunnel walls framing him on both sides, him sharp and the far tunnel softly out of focus, one figure in one scene. Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.
+```
+**Video:** (5 s clip)
+```
+He walks steadily toward the camera through the tunnel, his chains swinging with each step. Slow pull-back ahead of him. The torch flames flicker as he passes and the fog swirls around his boots.
+```
+
+---
+
+## X3 · Hooves riding into town (golden hour)
+
+New chat. 16:9, 2K. No attachments.
+```
+Close-up from behind at ground level of the hind legs and hooves of a dark brown horse walking away from the camera along a dusty dirt road, one hind hoof planted in the dirt and the other lifted mid-step, the end of a long dark tail swinging just above them. Far ahead in the background, at the end of the road, lies a small 1880s frontier town on the floor of a red-rock canyon: two rows of weathered wooden false-front buildings along one empty main street, with a white wooden church and its single bell tower at the far end, and tall red canyon walls rising on both sides. Low golden-hour sun comes from the right and rakes across the road, so each hoof casts a long sharp shadow and fine dust glows in the air. Warm orange sunlight on pale dust and dark brown horse legs against the red canyon and a hazy amber sky. Low close-up with the lens just above the road, the hooves sharp, the town small and softly out of focus in the background, only the horse's legs and tail in the frame. Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.
+```
+**Video:** (5 s clip)
+```
+The horse walks steadily toward the distant town, its hooves thudding down into the dusty road. Tracking shot following low behind the hooves. Dust puffs up with each step and the tail swings.
+```
+
+---
+
+## X4 · Trembling pebbles (golden hour)
+
+New chat. 16:9, 2K. Attach: 1 Main street, golden
+```
+Image 1 is the place: use it for the dirt street, the false-front buildings and the golden light only. Extreme close-up at ground level of the packed dirt of the main street, with about a dozen small rounded pebbles and grains of grit resting on the surface in the foreground and the thin crack in the street running through the frame behind them. Low golden sun from the right rakes across the dirt, so every pebble casts a long sharp shadow. Warm orange light on pale dust and grey-brown pebbles. Macro shot with the lens almost touching the ground, the pebbles sharp, the buildings and canyon wall far behind softly out of focus. Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.
+```
+**Video:** (5 s clip)
+```
+The ground begins to tremble and the pebbles shiver, then hop and bounce across the dirt in quick little jumps while thin dust lifts off the surface. Locked camera, fixed framing, low on the ground. Grit trickles into the crack behind them.
+```
