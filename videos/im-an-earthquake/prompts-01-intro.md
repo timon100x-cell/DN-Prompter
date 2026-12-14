@@ -3,7 +3,7 @@
 Names in "Attach" are your saved images. **Main street, golden** = look test image A (the one with Miner's Supply and Silver Spur Saloon), the start of all the main street states.
 Shots with a person at a new camera angle are made in two steps (empty plate first, then add the person), because one prompt that moves the camera and adds a character makes Grok rebuild the place.
 Every shot: a new chat unless it says "same chat".
-Video prompts updated 14 Dec to the new research: the main action and where it ends first, then the camera ("Locked camera, fixed framing" or one move with an end point), then what reacts. Clips 4 to 6 s, no time stamps, no "slightly". A moment that must land exactly on a beat gets a Last frame instead (ask me).
+Video prompts follow the tool's video rules merged 14 Dec (PR #4): main action and where it ends, then the camera ("Locked camera, fixed framing" or one named move with an end point), then what reacts. Each shot gives a clip length. No time stamps, no "slightly". A moment that must land exactly on a beat gets a pinned Last frame instead.
 
 ---
 
@@ -17,9 +17,9 @@ Move the camera onto the street just in front of the Miner's Supply porch at che
 ```
 Image 1 is the place: keep its porch, chair, street, church and light. Image 2 is the band line-up: use only the middle figure, for his spiked stovepipe hat, white porcelain mask, long tattered charcoal coat and black gloves, not his pose. Add that figure to Image 1 sitting on the wooden chair on the porch, leaning slightly forward, playing a black piano accordion strapped to his chest, his gloved right hand on the keys and his left hand on the bass buttons, the bellows half open. He is lit by the same low golden sun as the street, with a long shadow across the porch boards behind him. Medium-wide shot, the porch and him in the left of the frame, the empty street and the church softly out of focus on the right, one figure in one scene. Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.
 ```
-**Video:**
+**Video:** (6 s clip)
 ```
-He sways in time with the tune, the bellows opening wide and closing again with each phrase. Locked camera, fixed framing. Dust drifts through the sunlight behind him.
+He sways steadily in time with the tune, the bellows opening wide and closing again with each phrase. Locked camera, fixed framing. Dust drifts through the sunlight behind him, and his hat and mask stay exactly as in the first frame.
 ```
 Check: one chair, the mask and spiked hat as in the line-up, no other people, the street empty.
 
@@ -31,9 +31,9 @@ Same chat as the approved I1.
 ```
 Move in to an extreme close-up of his gloved fingers on the accordion keys and the folded leather bellows, sharp and frozen with no motion blur, warm low sun catching the dust in the air. Keep the gloves, the accordion and the golden light exactly as they are, the porch and street softly out of focus behind.
 ```
-**Video:**
+**Video:** (5 s clip)
 ```
-His fingers press a slow run of keys and the bellows open to full width. The camera pushes in until the gloved fingers fill the frame. Dust floats through the light.
+His fingers press a slow run of keys and the bellows open to full width. Slow push-in toward the gloved fingers until they fill the frame. Dust floats through the light.
 ```
 
 ---
@@ -44,9 +44,9 @@ New chat. Attach: 1 Canyon road, 2 Cowboy sheet
 ```
 Image 1 is the place: keep its road, guard posts, canyon walls, the town far below and the light. Image 2 is the character sheet: use it for his skull, hat, bandana and duster only, not its light or pose. The skeleton cowboy in his dust-caked torn tan duster, rust-red bandana and sun-faded hat sits on a dark brown horse with a dusty saddle, stopped at the near bend of the road beside the guard posts, his head turned down toward the town far below. Horse and rider together stand about three guard posts tall. He is lit by the same low golden sun as the road, with no studio light, his colors slightly muted by the dust, and a long shadow of horse and rider across the road. Wide shot from higher up the road, the town small in the valley beyond him, one figure in one scene. Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.
 ```
-**Video:**
+**Video:** (5 s clip)
 ```
-The horse shifts its weight twice and flicks its tail, then stands still. Locked camera, fixed framing. The cowboy stays motionless looking down, jaw still, only the hem of his duster moving in the wind. Sound: wind only, no speech.
+The horse shifts its weight twice and flicks its tail, then stands still. Locked camera, fixed framing. The cowboy stays silent and motionless looking down, jaw still, only the hem of his duster moving in the wind; his hat, bandana and duster stay exactly as in the first frame. Sound: wind only, no speech.
 ```
 Check: one horse, one rider, the town still small and empty below.
 
@@ -55,9 +55,9 @@ Check: one horse, one rider, the town still small and empty below.
 ## D1 · 0:11 · "IT'S ME!" Full band slam
 
 No new image: use the **Band master** as the start frame.
-**Video:**
+**Video:** (4 s clip)
 ```
-At the very start the whole band hits at once: the drummer slams both sticks down, the guitarist and bassist strike their strings and the singer leans into the microphone, then they hold. Locked camera, fixed framing. The fog bursts outward across the floor and the torch flames flare.
+The whole band slams in at once: the drummer smashes both sticks down, the guitarist and bassist strike their strings hard and the singer lunges into the microphone, then they hold. Locked camera, fixed framing. The fog bursts outward across the floor and the torch flames flare.
 ```
 
 ---
@@ -72,9 +72,9 @@ Move the camera down to the ground in the middle of the road at the lower switch
 ```
 Image 1 is the place: keep its road, rock wall, guard posts and light. Image 2 is the character sheet: use it for his skull, hat, bandana and duster only. The skeleton cowboy in his dust-caked torn tan duster, rust-red bandana and sun-faded hat rides a dark brown horse with a dusty saddle down the road toward the camera, the horse's front hooves close to the lens, one front hoof lifted for the next step. He is lit by the same low golden sun from the right, with no studio light, dust hanging in the air around the hooves. Low-angle shot from the ground, the hooves large and sharp in the foreground, horse and rider rising above them against the canyon wall, one figure in one scene. Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.
 ```
-**Video:**
+**Video:** (5 s clip)
 ```
-The horse walks down the road toward the camera until its front hooves fill the bottom of the frame. Locked camera, fixed framing, low on the ground. Dust bursts up from each hoof and the cowboy sways in the saddle.
+The horse walks steadily down the road toward the camera until its front hooves fill the bottom of the frame. Locked camera, fixed framing, low on the ground. Dust bursts up from each hoof and the cowboy sways in the saddle.
 ```
 
 ---
@@ -85,9 +85,9 @@ Same chat as the Band master, or a new chat with Band master attached.
 ```
 Focus on the drummer in the gas mask playing the drum kit with passion, both sticks raised high above the cymbals, sharp and frozen with no motion blur. Only the drummer is in the frame, with the dark tunnel mouth and the scaffolding behind him softly out of focus. Keep his mask, vest, barbed wire on his arms, the drum kit, the fog and the torchlight as they are.
 ```
-**Video:**
+**Video:** (5 s clip)
 ```
-He pounds the drums in a fast, heavy rhythm with big full-arm strokes, ending with both sticks on the crash cymbals. The camera pushes in until he fills the frame from the waist up. The cymbals shake and the fog rolls around the kit.
+He pounds the drums in a fast, heavy rhythm with big full-arm strokes, ending with both sticks on the crash cymbals. Slow push-in toward the drummer until he fills the frame from the waist up. The cymbals shake and the fog rolls around the kit.
 ```
 
 ---
@@ -98,7 +98,7 @@ New chat. Attach: 1 Main street, golden, 2 Cowboy sheet
 ```
 Image 1 is the place: keep its two rows of false-front buildings with covered boardwalks, the white church with its one bell tower at the far end, the crack down the middle of the street, the canyon walls and the golden light. Image 2 is the character sheet: use it for his skull, hat, bandana and duster only, not its light or pose. Remove the horse at the hitching rail. The skeleton cowboy in his dust-caked torn tan duster, rust-red bandana and sun-faded hat rides a dark brown horse with a dusty saddle slowly down the middle of the street toward the camera, a third of the way between the church and the camera, the thin crack in the dirt running in front of the horse's hooves. Horse and rider together reach the top of the boardwalk posts. He is lit by the same low golden sun from the right as the street, with no studio light, a long shadow across the dirt. Wide shot from street level, the empty town around him, one figure in one scene. Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.
 ```
-**Video:**
+**Video:** (6 s clip)
 ```
 The horse walks slowly toward the camera along the crack and stops. Locked camera, fixed framing. Dust rises from each hoof and the cowboy sways in the saddle.
 ```
@@ -114,7 +114,7 @@ Same chat as the Band master, or a new chat with Band master attached.
 ```
 Focus on the guitarist in the red helmet mask and burgundy coat playing the six-string electric guitar with passion, leaning back into the riff, right hand striking the strings near the body and left hand on the neck, sharp and frozen with no motion blur. The banjo player behind him at the left is softly out of focus. Keep his helmet, mohawk crest, coat, the guitar, the fog and the torchlight as they are.
 ```
-**Video:**
+**Video:** (5 s clip)
 ```
-He strikes the strings in hard downstrokes and throws his upper body back on the last one, the mohawk crest swinging. The camera slides left until the banjo player is hidden behind him. The fog drifts past his legs.
+He strikes the strings in hard downstrokes and throws his upper body back on the last one, the mohawk crest swinging. The camera drifts slowly to the left until the banjo player is hidden behind him. The fog drifts past his legs.
 ```
