@@ -50,7 +50,7 @@ Main street must stay: two rows of two-story wooden false-front buildings with c
 
 ## Band
 
-Status: line-ups A and B approved 14 Dec 2026; instruments regular, weathered and dusty, no separate instrument images (timon); next mine cavern, instruments, stage plate, band master. Six skeletons, each a different frontier type (timon: dress B). Full band plays mostly inside the mine from his youth (timon, 14 Dec, replaces the main street stage): a dark, huge mine cavern, fog low to the ground, lit by torches. Keep it big and cinematic, not a cramped tunnel. Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
+Status: line-ups A and B and band master (`refs/band-master.jpg`) approved 14 Dec 2026. Band master: singer front center, guitarist left, banjo far left, bassist right, accordion far right, drummer seated at the back center in front of the tunnel; rails and ore cart hidden by fog. instruments regular, weathered and dusty, no separate instrument images (timon); next mine cavern, instruments, stage plate, band master. Six skeletons, each a different frontier type (timon: dress B). Full band plays mostly inside the mine from his youth (timon, 14 Dec, replaces the main street stage): a dark, huge mine cavern, fog low to the ground, lit by torches. Keep it big and cinematic, not a cramped tunnel. Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
 
 - **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
 - **Stage:** the mine cavern (location 6). Gear positions set on the stage plate.
@@ -70,6 +70,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/band-master.jpg` | Band master | every band shot is a focus edit of this |
 | `refs/mine-cavern-master.jpg` | Mine cavern | band stage, front view |
 | `refs/band-lineup-b.jpg` | Band line-up B | banjo, accordion, drummer: clothing and heads (drummer keeps a small star badge on his vest) |
 | `refs/band-lineup-a.jpg` | Band line-up A | singer, guitarist, bassist: clothing and heads |
@@ -77,7 +78,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 | `refs/boy-source.jpg` | Boy source | front view for the sheet |
 | `refs/cowboy-dust-sheet.jpg` | Cowboy sheet | his look in every shot |
 | `refs/cowboy-dust-source.jpg` | Cowboy source | front view for the sheet |
-| `refs/style-pick.jpg` | Look test pick | the locked look (16mm); also the main street at golden hour |
+| `refs/style-pick.jpg` | Main street (look test pick) | the locked look (16mm); main street master, state (a) golden hour intact |
 
 ## Song map
 
