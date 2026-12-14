@@ -1,6 +1,6 @@
 # Video bible: I'm an Earthquake
 
-Started: 13 Dec 2026. Current stage: 3 Characters.
+Started: 13 Dec 2026. Current stage: 4 Locations.
 
 ## World
 
@@ -40,7 +40,7 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 - **Short anchor:** `the thin barefoot boy in his oversized torn shirt, suspenders and rust-red bandana`
 - **Link to the cowboy:** the same rust-red bandana.
 - **Note:** in the approved source the eyebrow scar is a fresh reddish cut with a thin scratch down his left cheek, and the shirt fits only loosely; timon kept it like that (14 Dec).
-- **Source:** `refs/boy-source.jpg` approved 14 Dec 2026. Sheet: to do.
+- **Source:** `refs/boy-source.jpg` approved 14 Dec 2026. Sheet: `refs/boy-sheet.jpg` approved 14 Dec 2026.
 
 ## Locations
 
@@ -54,6 +54,7 @@ Status: not started (questions to ask).
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/boy-sheet.jpg` | Boy sheet | his look in every flashback shot |
 | `refs/boy-source.jpg` | Boy source | front view for the sheet |
 | `refs/cowboy-dust-sheet.jpg` | Cowboy sheet | his look in every shot |
 | `refs/cowboy-dust-source.jpg` | Cowboy source | front view for the sheet |
