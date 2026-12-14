@@ -70,6 +70,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/main-street-dawn-ruins.jpg` | Main street, dawn ruins | state (d) overview: grey fog hides the canyon walls (timon kept it), smoke from two heaps, church tilted |
 | `refs/main-street-night-collapse.jpg` | Main street, night collapse | state (c) overview: right side a heap of wreckage with two fires, left frames standing, church tilted with tower standing, dust storm hides the canyon walls |
 | `refs/main-street-cracking.jpg` | Main street, cracking (dusk) | state (b) overview: wide chasm down the street, right buildings sagging |
 | `refs/main-street-dusk.jpg` | Main street, dusk | dusk, intact, lamps lit; built from look test image A (signs Miner's Supply, Silver Spur Saloon) |
