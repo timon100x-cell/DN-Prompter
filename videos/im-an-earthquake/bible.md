@@ -11,7 +11,7 @@ Started: 13 Dec 2026. Current stage: 4 Locations and 4B Band.
 - **Place and time:** 1880s Arizona red-rock canyon, dry and blazing. One town, two times: present (the boomtown) and the flashback (mining camp, years earlier).
 - **Light rules:** starts at golden hour and darkens into a dust-storm night as the town falls. Main light: low warm sun, later fire and oil lamps through dust. Flashback: cold blue-gray dawn light.
 - **Palette:** subjects in warm orange sunlight and firelight against pale dust and deep red canyon rock. Flashback: desaturated blue-gray.
-- **Camera rules:** a mix of three: low angles looking up at him and the falling buildings, huge wide shots that make the town small under the canyon walls, and close-ups of boots and hands on the cracking ground. Locations always big and cinematic, no cramped rooms.
+- **Camera rules:** a mix of three: low angles looking up at him and the falling buildings, huge wide shots that make the town small under the canyon walls, and close-ups of boots and hands on the cracking ground. Locations always big and cinematic, no cramped rooms. The cowboy's horse: a dark brown horse with a dusty saddle.
 - **Motifs:** a crack that follows his footsteps (the only motif, timon 14 Dec).
 - **Never appears:** other people in the present-day town (it is empty; only the cowboy, and the boy in the flashback), blood, dead bodies, guns or revolvers. Never describe the cowboy's skull surface or his height or size.
 
@@ -70,6 +70,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| (timon's own) | Canyon road, Saloon dusk/night/collapsing, Church dusk/wrecked | made by timon 14 Dec, not checked here |
 | `refs/mining-camp.jpg` | Mining camp | flashback (verse 2): timber-framed mine entrance at the back of a rock cut, rails with three ore carts, about twelve grey tents, small campfire at right, cold blue storm light |
 | `refs/main-street-dawn-ruins.jpg` | Main street, dawn ruins | state (d) overview: grey fog hides the canyon walls (timon kept it), smoke from two heaps, church tilted |
 | `refs/main-street-night-collapse.jpg` | Main street, night collapse | state (c) overview: right side a heap of wreckage with two fires, left frames standing, church tilted with tower standing, dust storm hides the canyon walls |
@@ -83,7 +84,8 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 | `refs/boy-source.jpg` | Boy source | front view for the sheet |
 | `refs/cowboy-dust-sheet.jpg` | Cowboy sheet | his look in every shot |
 | `refs/cowboy-dust-source.jpg` | Cowboy source | front view for the sheet |
-| `refs/style-pick.jpg` | Main street (look test pick) | the locked look (16mm); main street master, state (a) golden hour intact |
+| `refs/main-street-golden.jpg` | Main street, golden | look test image A; main street master, state (a) golden hour intact (has a horse at the rail to remove in shots) |
+| `refs/style-pick.jpg` | Look test pick (B) | the locked 16mm look only |
 
 ## Song map
 
