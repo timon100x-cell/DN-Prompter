@@ -35,7 +35,9 @@ Skeletons have no faces, so members are told apart only by what is on and around
 - one color accent from the video's palette
 - build (tall and narrow, broad, short)
 
-Their instrument does the rest. Propose these differences yourself in the summary after the questions and let Tim adjust.
+Their instrument does the rest.
+
+Faces do not have to show (Tim, 14 Dec 2026). Members may hide their skulls completely behind masks, helmets or wraps; bone hands are enough to show they are skeletons. Do not assume every skull must be visible, and ask Tim which members, if any, show their face. Don't show bare ribcages by default either: in I'm an Earthquake only the singer shows his ribs. Propose these differences yourself in the summary after the questions and let Tim adjust.
 
 ## What goes into the bible
 

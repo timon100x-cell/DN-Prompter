@@ -55,15 +55,15 @@ Status: line-up references in progress (14 Dec 2026). Six skeletons, each a diff
 - **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
 - **Stage:** the mine cavern (location 6). Gear positions set on the stage plate.
 
-Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apocalyptic wasteland, road-warrior vibe; masks and cool attributes welcome. Never name a film or franchise in prompts. Only the singer shows his ribcage; every other member's torso is fully covered (timon, 14 Dec).
+Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apocalyptic wasteland, road-warrior vibe; masks and cool attributes welcome. Never name a film or franchise in prompts. Only the singer shows his face (skull) and ribcage; the others hide their faces behind masks, helmets or wraps, and only their bone hands show they are skeletons (timon, 14 Dec); every other member's torso is fully covered (timon, 14 Dec).
 
 | Member | Member block | Instrument | Hand | Line-up |
 | --- | --- | --- | --- | --- |
 | Singer | tall, long wild black hair, round black welding goggles over the eye sockets, cropped black leather biker jacket with silver spikes on both shoulders, bare ribs, black leather trousers, chains around the waist | microphone | | A, left |
-| Guitarist | narrow, tall dusty-red horsehair mohawk crest on the bare skull, rusted iron jaw mask bolted over the lower jaw, long burgundy leather coat buttoned closed up to the collar, studded leather arm guards | six-string electric guitar | right | A, middle |
-| Bassist | broad and heavy-boned, dented chrome motorcycle helmet with two short horns, a thick black leather jerkin laced closed over the whole torso, one spiked rusted-steel plate on his left shoulder, one heavy chain across the chest | four-string bass guitar | right | A, right |
-| Banjo | short, dusty wide-brimmed hat ringed with bottle caps, brass sand goggles resting on the brim, faded orange desert scarf around the neck, a faded grey long-sleeved shirt buttoned closed under a cut-off denim vest covered in patches | five-string banjo | right | B, left |
-| Accordion | tall, black stovepipe hat with welded steel spikes around the brim, plain white porcelain mask over the upper half of the skull with two eye holes, long tattered charcoal leather coat buttoned closed to the throat, black gloves | accordion | | B, middle |
+| Guitarist | narrow, tall dusty-red horsehair mohawk crest on the bare skull, a full rusted iron mask welded over his whole skull with two narrow eye slits, long burgundy leather coat buttoned closed up to the collar, studded leather arm guards | six-string electric guitar | right | A, middle |
+| Bassist | broad and heavy-boned, closed dented chrome motorcycle helmet with two short horns and a dark visor pulled down over the face, a thick black leather jerkin laced closed over the whole torso, one spiked rusted-steel plate on his left shoulder, one heavy chain across the chest | four-string bass guitar | right | A, right |
+| Banjo | short, dusty wide-brimmed hat ringed with bottle caps, brass sand goggles, faded orange desert scarf wrapped over the face up to the eyes, the sand goggles pulled down over the eyes, a faded grey long-sleeved shirt buttoned closed under a cut-off denim vest covered in patches | five-string banjo | right | B, left |
+| Accordion | tall, black stovepipe hat with welded steel spikes around the brim, plain white porcelain mask covering the whole face with two small eye holes, long tattered charcoal leather coat buttoned closed to the throat, black gloves | accordion | | B, middle |
 | Drummer | broad shoulders, black leather gas mask with round brass eyepieces strapped over the skull, a sleeveless black leather vest zipped closed over the whole torso, shoulder pads cut from black tire rubber | drum kit | | B, right |
 
 ## Reference images
