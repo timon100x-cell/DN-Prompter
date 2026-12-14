@@ -31,7 +31,7 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 - **Outfit block:** `He wears a sun-faded wide-brimmed tan cowboy hat with a sweat-stained band, a torn ankle-length duster of heavy tan canvas with a ragged hem, a faded rust-red bandana knotted around his neck, a grey work shirt under a dark brown vest, a brown leather belt with an empty leather holster on his right hip, dark trousers and scuffed brown leather boots, all coated in a layer of pale canyon dust.`
 - **Short anchor:** `the skeleton cowboy in his dust-caked torn tan duster, rust-red bandana and sun-faded hat`
 - **Never:** fox tail (tried, timon said no), any gun; the holster stays empty (timon, 14 Dec).
-- **Source:** `refs/cowboy-dust-source.jpg` approved 14 Dec 2026. Sheet: to do.
+- **Source:** `refs/cowboy-dust-source.jpg` approved 14 Dec 2026. Sheet: `refs/cowboy-dust-sheet.jpg` approved 14 Dec 2026.
 
 ### The boy
 
@@ -49,6 +49,7 @@ Status: not started (questions to ask).
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/cowboy-dust-sheet.jpg` | Cowboy sheet | his look in every shot |
 | `refs/cowboy-dust-source.jpg` | Cowboy source | front view for the sheet |
 | `refs/style-pick.jpg` | Look test pick | the locked look (16mm); also the main street at golden hour |
 

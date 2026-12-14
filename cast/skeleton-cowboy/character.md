@@ -30,6 +30,12 @@ One sheet per outfit. Add a new entry here whenever Tim approves a new outfit.
 - **Short anchor:** `the skeleton king in his faded blue brocade robe, black fur collar and flaking gold-painted wooden crown`
 - **Sheet:** `royal-robe-sheet.jpg` (approved 13 Nov 2026). Crown prop: `royal-robe-crown.jpg`. Always attach the crown prop too when the crown is close to camera; Grok turns crowns into metal without it.
 
+### Outfit 3: dust-caked duster (first used in I'm an Earthquake, 14 Dec 2026)
+
+- **Outfit block:** `He wears a sun-faded wide-brimmed tan cowboy hat with a sweat-stained band, a torn ankle-length duster of heavy tan canvas with a ragged hem, a faded rust-red bandana knotted around his neck, a grey work shirt under a dark brown vest, a brown leather belt with an empty leather holster on his right hip, dark trousers and scuffed brown leather boots, all coated in a layer of pale canyon dust.`
+- **Short anchor:** `the skeleton cowboy in his dust-caked torn tan duster, rust-red bandana and sun-faded hat`
+- **Sheet:** `dust-duster-sheet.jpg` (approved 14 Dec 2026). The holster stays empty (no guns).
+
 ## History
 
 The older "dark-nord-image-prompt" skill described him with Midjourney flags and stacked style words. Those are dropped. This file replaces that skill's character section.
