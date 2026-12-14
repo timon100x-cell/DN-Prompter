@@ -3,6 +3,7 @@
 Names in "Attach" are your saved images. **Main street, golden** = look test image A (the one with Miner's Supply and Silver Spur Saloon), the start of all the main street states.
 Shots with a person at a new camera angle are made in two steps (empty plate first, then add the person), because one prompt that moves the camera and adds a character makes Grok rebuild the place.
 Every shot: a new chat unless it says "same chat".
+Video prompts updated 14 Dec to the new research: the main action and where it ends first, then the camera ("Locked camera, fixed framing" or one move with an end point), then what reacts. Clips 4 to 6 s, no time stamps, no "slightly". A moment that must land exactly on a beat gets a Last frame instead (ask me).
 
 ---
 
@@ -18,7 +19,7 @@ Image 1 is the place: keep its porch, chair, street, church and light. Image 2 i
 ```
 **Video:**
 ```
-He sways gently with the tune, the bellows slowly opening and closing as his fingers move over the keys. Dust drifts through the sunlight. The camera holds still.
+He sways in time with the tune, the bellows opening wide and closing again with each phrase. Locked camera, fixed framing. Dust drifts through the sunlight behind him.
 ```
 Check: one chair, the mask and spiked hat as in the line-up, no other people, the street empty.
 
@@ -32,7 +33,7 @@ Move in to an extreme close-up of his gloved fingers on the accordion keys and t
 ```
 **Video:**
 ```
-The fingers press the keys in a slow melody and the bellows breathe open. Dust drifts through the light. The camera pushes in very slowly.
+His fingers press a slow run of keys and the bellows open to full width. The camera pushes in until the gloved fingers fill the frame. Dust floats through the light.
 ```
 
 ---
@@ -45,7 +46,7 @@ Image 1 is the place: keep its road, guard posts, canyon walls, the town far bel
 ```
 **Video:**
 ```
-The horse shifts its weight and flicks its tail; the cowboy stays still, looking down at the town. The edge of his duster stirs in the wind. The camera holds still.
+The horse shifts its weight twice and flicks its tail, then stands still. Locked camera, fixed framing. The cowboy stays motionless looking down, jaw still, only the hem of his duster moving in the wind. Sound: wind only, no speech.
 ```
 Check: one horse, one rider, the town still small and empty below.
 
@@ -56,7 +57,7 @@ Check: one horse, one rider, the town still small and empty below.
 No new image: use the **Band master** as the start frame.
 **Video:**
 ```
-On the first beat the whole band hits at once: the drummer slams both sticks down, the guitarist and bassist strike their strings, and the singer leans into the microphone. The fog bursts outward across the floor and the torch flames flare. The camera jolts slightly and holds.
+At the very start the whole band hits at once: the drummer slams both sticks down, the guitarist and bassist strike their strings and the singer leans into the microphone, then they hold. Locked camera, fixed framing. The fog bursts outward across the floor and the torch flames flare.
 ```
 
 ---
@@ -73,7 +74,7 @@ Image 1 is the place: keep its road, rock wall, guard posts and light. Image 2 i
 ```
 **Video:**
 ```
-The horse walks steadily down the road toward the camera, hooves thudding into the dirt and kicking up dust. The cowboy sways in the saddle. The camera holds low as the horse passes over it.
+The horse walks down the road toward the camera until its front hooves fill the bottom of the frame. Locked camera, fixed framing, low on the ground. Dust bursts up from each hoof and the cowboy sways in the saddle.
 ```
 
 ---
@@ -86,7 +87,7 @@ Focus on the drummer in the gas mask playing the drum kit with passion, both sti
 ```
 **Video:**
 ```
-He brings both sticks down hard on the drums in a fast pounding rhythm, the cymbals shaking. The fog rolls around the kit. The camera pushes in slowly.
+He pounds the drums in a fast, heavy rhythm with big full-arm strokes, ending with both sticks on the crash cymbals. The camera pushes in until he fills the frame from the waist up. The cymbals shake and the fog rolls around the kit.
 ```
 
 ---
@@ -99,8 +100,10 @@ Image 1 is the place: keep its two rows of false-front buildings with covered bo
 ```
 **Video:**
 ```
-The horse walks slowly toward the camera along the crack, dust rising from its hooves. Behind it the street stays empty and still. The camera slowly pulls back.
+The horse walks slowly toward the camera along the crack and stops. Locked camera, fixed framing. Dust rises from each hoof and the cowboy sways in the saddle.
 ```
+Video test (from the research): run this plain 6 s prompt twice, then the 8 s timed version once: `Locked camera, fixed framing. 0-4s: the horse walks slowly toward the camera along the crack, dust rising from each hoof. 4-6s: the horse stops and the cowboy lifts his head toward the camera. 6-8s: dust drifts past, horse and rider still.` Note the second each beat starts and tell me; it goes into the tool's lessons.
+
 Check: one horse with him on it (the old horse at the rail gone), the street otherwise empty, the church with one tower.
 
 ---
@@ -113,5 +116,5 @@ Focus on the guitarist in the red helmet mask and burgundy coat playing the six-
 ```
 **Video:**
 ```
-He strikes the strings hard and rocks his upper body to the riff, the mohawk crest swaying. The fog drifts past his legs. The camera slides slowly to the left.
+He strikes the strings in hard downstrokes and throws his upper body back on the last one, the mohawk crest swinging. The camera slides left until the banjo player is hidden behind him. The fog drifts past his legs.
 ```
