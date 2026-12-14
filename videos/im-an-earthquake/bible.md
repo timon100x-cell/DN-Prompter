@@ -12,8 +12,8 @@ Started: 13 Dec 2026. Current stage: 2 Look test.
 - **Light rules:** starts at golden hour and darkens into a dust-storm night as the town falls. Main light: low warm sun, later fire and oil lamps through dust. Flashback: cold blue-gray dawn light.
 - **Palette:** subjects in warm orange sunlight and firelight against pale dust and deep red canyon rock. Flashback: desaturated blue-gray.
 - **Camera rules:** a mix of three: low angles looking up at him and the falling buildings, huge wide shots that make the town small under the canyon walls, and close-ups of boots and hands on the cracking ground. Locations always big and cinematic, no cramped rooms.
-- **Motifs:** a crack that follows his footsteps. (More to pick.)
-- **Never appears:** blood, dead bodies, guns or revolvers. Never describe the cowboy's skull surface or his height or size.
+- **Motifs:** a crack that follows his footsteps (the only motif, timon 14 Dec).
+- **Never appears:** other people in the present-day town (it is empty; only the cowboy, and the boy in the flashback), blood, dead bodies, guns or revolvers. Never describe the cowboy's skull surface or his height or size.
 
 ## Look line
 
