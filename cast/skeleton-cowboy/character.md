@@ -4,12 +4,14 @@ Saved character for Dark Nord. He is always a skeleton. His outfit may change fr
 
 ## Identity block (never changes)
 
-`A tall skeleton cowboy with a smooth, intact, weathered bone-white skull and empty dark eye sockets.`
+`A skeleton cowboy with a weathered bone-white skull and empty dark eye sockets.`
 
 Notes:
 
 - He has no skin, lips or eyes, so he never needs an expression sheet. Emotion comes from pose, head tilt and hands.
-- The skull is smooth and intact. No cracks, fissures, fractures or markings of any kind on the skull, ever (Tim, 13 November 2026). Never write those words for the skull.
+- Never describe the skull's surface at all: not smooth, not intact, not cracked (Tim, 2 Dec 2026, replaces the 13 Nov rule). Cracks are fine if Grok adds them; just don't put focus on them.
+- Never mention his height or size (no "tall", no "normal height"); just "a skeleton cowboy" (Tim, 10 Dec 2026).
+- No guns or revolvers in any prompt (Tim, 2 Dec 2026).
 - Pose energy: powerful, defiant, in command of the scene. Never passive or slumped unless Tim asks.
 
 ## Outfits

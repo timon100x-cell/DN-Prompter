@@ -1,6 +1,6 @@
 # Video bible: I'm an Earthquake
 
-Started: 13 Dec 2026. Current stage: 2 Look test.
+Started: 13 Dec 2026. Current stage: 3 Characters.
 
 ## World
 
@@ -17,11 +17,9 @@ Started: 13 Dec 2026. Current stage: 2 Look test.
 
 ## Look line
 
-Status: draft, testing three on 14 Dec 2026
+Status: locked on 14 Dec 2026 (B, 16mm)
 
-- A: `Photoreal 35mm film still with fine grain, natural surface texture, everything in the focal plane sharp.`
-- B: `Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.`
-- C: `Photoreal large-format film still with extremely fine grain, crisp edges and deep detail across the whole frame.`
+`Photoreal 16mm film still with heavy visible grain and soft contrast, handheld documentary feel.`
 
 Style pick: `refs/style-pick` (not attached to shots by default)
 
@@ -41,6 +39,7 @@ Status: not started (questions to ask).
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/style-pick.jpg` | Look test pick | the locked look (16mm); also the main street at golden hour |
 
 ## Setups used
 

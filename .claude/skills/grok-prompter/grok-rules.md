@@ -38,7 +38,7 @@ Four to six plain sentences, always in this order. With references attached, the
 - Emotion as something visible: "jaw tight, eyes narrowed", not "angry".
 - Words that must appear in the image go in quotes with their position.
 - Photoreal always. Tim's videos are photoreal film stills, so never drift into illustration words.
-- **Skeleton skulls are smooth and intact.** Write "smooth, intact skull" (or "smooth, clean skull") in every prompt or edit where a skull is in frame, including short focus edits. Never write cracks, fissures, seams, glowing marks or anything similar on the skeleton cowboy, in any video (Tim, 13 Nov 2026). Grok adds hairline cracks and seams on its own in close-ups, so check for them every time. Band members may get soot and ash when the story burns, but no cracks.
+- **Never describe the skeleton cowboy's skull surface** (Tim, 2 Dec 2026, replaces the 13 Nov smooth-skull rule): no "smooth", "intact", "cracked" or similar. Cracks are fine if Grok adds them. Never mention his height or size either (10 Dec 2026), and no guns or revolvers in any prompt (2 Dec 2026).
 
 ## Reference images
 
