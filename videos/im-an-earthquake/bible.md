@@ -70,6 +70,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/mining-camp.jpg` | Mining camp | flashback (verse 2): timber-framed mine entrance at the back of a rock cut, rails with three ore carts, about twelve grey tents, small campfire at right, cold blue storm light |
 | `refs/main-street-dawn-ruins.jpg` | Main street, dawn ruins | state (d) overview: grey fog hides the canyon walls (timon kept it), smoke from two heaps, church tilted |
 | `refs/main-street-night-collapse.jpg` | Main street, night collapse | state (c) overview: right side a heap of wreckage with two fires, left frames standing, church tilted with tower standing, dust storm hides the canyon walls |
 | `refs/main-street-cracking.jpg` | Main street, cracking (dusk) | state (b) overview: wide chasm down the street, right buildings sagging |
