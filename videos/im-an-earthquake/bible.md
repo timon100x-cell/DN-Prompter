@@ -1,6 +1,6 @@
 # Video bible: I'm an Earthquake
 
-Started: 13 Dec 2026. Current stage: 4 Locations.
+Started: 13 Dec 2026. Current stage: 4 Locations and 4B Band.
 
 ## World
 
@@ -44,11 +44,25 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 
 ## Locations
 
-To do: the canyon boomtown (main street, church, saloon), the mining camp (flashback).
+Approved list (timon, 14 Dec): 1 Main street (master = look test pick B), 2 Church inside, 3 Saloon inside, 4 Canyon road in, 5 Mining camp (flashback, cold blue dawn).
+Town states, overview first: (a) golden hour intact, (b) dusk, cracks opening and buildings leaning, (c) dust-storm night collapsed, lit by fires, (d) grey dawn, ruins and dust.
+Main street must stay: two rows of two-story wooden false-front buildings with covered plank boardwalks, the white wooden church with one bell tower at the far end, one long crack down the middle of the street, red canyon walls rising above the roofs on both sides.
 
 ## Band
 
-Status: line-up set 14 Dec: lead singer, electric guitar, bass guitar, drum kit, banjo, accordion (six skeletons). Intro: the accordion player alone, sitting on a chair on a front porch, playing the intro tune (timon). Dress and stage still to ask.
+Status: line-up references in progress (14 Dec 2026). Six skeletons, each a different frontier type (timon: dress B). Full band plays in the middle of the cracked main street (timon: stage A). Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
+
+- **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
+- **Stage:** main street, middle of the street on the crack. Gear and light state to set when the song map plan is made.
+
+| Member | Member block | Instrument | Hand | Line-up |
+| --- | --- | --- | --- | --- |
+| Singer, the preacher | tall and narrow, flat-brimmed black preacher hat, long black frock coat buttoned to the throat, white clerical collar | microphone | | A, left |
+| Guitarist, the gambler | narrow, black bowler hat, burgundy brocade vest over bare ribs with no shirt, black sleeve garters on the bare arm bones, gold watch chain | six-string electric guitar | right | A, middle |
+| Bassist, the blacksmith | broad and heavy-boned, bare skull, heavy scorched brown leather apron over the bare ribcage, thick leather wrist cuffs | four-string bass guitar | right | A, right |
+| Banjo, the gold miner | short, battered grey slouch hat, faded orange flannel shirt with rolled sleeves, patched canvas trousers, suspenders | five-string banjo | right | B, left |
+| Accordion, the undertaker | tall, black stovepipe hat, long charcoal-grey tailcoat, black gloves | accordion | | B, middle |
+| Drummer, the railroad worker | broad shoulders, blue-and-white striped engineer cap, striped blue denim overalls over bare ribs | drum kit | | B, right |
 
 ## Reference images
 
