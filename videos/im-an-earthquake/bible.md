@@ -48,7 +48,7 @@ To do: the canyon boomtown (main street, church, saloon), the mining camp (flash
 
 ## Band
 
-Status: not started (questions to ask).
+Status: line-up set 14 Dec: lead singer, electric guitar, bass guitar, drum kit, banjo, accordion (six skeletons). Intro: the accordion player alone, sitting on a chair on a front porch, playing the intro tune (timon). Dress and stage still to ask.
 
 ## Reference images
 
@@ -59,6 +59,28 @@ Status: not started (questions to ask).
 | `refs/cowboy-dust-sheet.jpg` | Cowboy sheet | his look in every shot |
 | `refs/cowboy-dust-source.jpg` | Cowboy source | front view for the sheet |
 | `refs/style-pick.jpg` | Look test pick | the locked look (16mm); also the main street at golden hour |
+
+## Song map
+
+Audio: `Don't Build Your House on Me (P) (Crop).wav` (project files, 14 Dec 2026). Song length: 3:32. Clip length: about 4 to 5 seconds (about 47 clips in all). Timings measured from the audio.
+
+| Section | Start | End | Seconds | Lyric or music | Time and state | Clips |
+| --- | --- | --- | --- | --- | --- | --- |
+| Intro | 0:00 | 0:11 | 11 | solo accordion; spoken "nahhh... it's not you" | | 2 to 3 |
+| Drop | 0:11 | 0:14 | 3 | full band slam, shouted "IT'S ME!" | | 1 |
+| Band intro | 0:14 | 0:33 | 19 | instrumental, tribal toms, fiddle | | 4 |
+| Verse 1 | 0:33 | 0:47 | 14 | "There's folk who love..." to "hands that shake" | | 3 |
+| Whisper | 0:47 | 0:49 | 2 | "Then there is me" | | 1 |
+| Pre-chorus | 0:49 | 1:01 | 12 | "I answer love with hate..." to screamed "Run, darlin'" | | 3 |
+| Chorus 1 | 1:01 | 1:16 | 15 | "I'm an earthquake..." | | 3 to 4 |
+| Instrumental break | 1:16 | 1:43 | 27 | wild fiddle solo, tribal toms (loudest part so far) | | 6 |
+| Verse 2 | 1:43 | 1:56 | 13 | "I was raised on fist and boot..." (boy flashback) | | 3 |
+| Bridge | 1:56 | 2:10 | 14 | "Now I'm always restless..." (quiet, sparse) | | 3 |
+| Build | 2:10 | 2:20 | 10 | "But sooner or later the tremors start..." | | 2 |
+| Climax | 2:20 | 2:24 | 4 | screamed "Lord, I swear... I really can't!" | | 1 |
+| Final chorus | 2:24 | 2:38 | 14 | "I'm an earthquake..." | | 3 |
+| Final refrain | 2:38 | 2:51 | 13 | "So don't build your house on me..." | | 3 |
+| Outro | 2:51 | 3:32 | 41 | instrumental, keeps building to the loudest point of the song (3:10 to 3:26), hard stop at 3:31 | | 8 to 9 |
 
 ## Setups used
 
