@@ -44,7 +44,7 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 
 ## Locations
 
-Approved list (timon, 14 Dec): 1 Main street (master = look test pick B), 2 Church inside, 3 Saloon inside, 4 Canyon road in, 5 Mining camp (flashback, cold blue dawn), 6 Mine cavern inside (band stage; dark, low fog, torches; the same mine as the flashback camp).
+Approved list (timon, 14 Dec): 1 Main street (master = look test pick B), 2 Church inside, 3 Saloon inside, 4 Canyon road in, 5 Mining camp (flashback, cold blue dawn), 6 Mine cavern inside (band stage; dark, low fog, torches; the same mine as the flashback camp). Master `refs/mine-cavern-master.jpg` approved 14 Dec. Must stay: red rock walls with torches in iron brackets along both side walls, a timber-beamed ceiling, tall wooden scaffolding with ladders and railings at the back right, a dark arched tunnel mouth at the back center-left, one pair of rails curving from the left foreground to the tunnel with one wooden ore cart on them, open floor in the middle, white fog low over the ground.
 Town states, overview first: (a) golden hour intact, (b) dusk, cracks opening and buildings leaning, (c) dust-storm night collapsed, lit by fires, (d) grey dawn, ruins and dust.
 Main street must stay: two rows of two-story wooden false-front buildings with covered plank boardwalks, the white wooden church with one bell tower at the far end, one long crack down the middle of the street, red canyon walls rising above the roofs on both sides.
 
@@ -70,6 +70,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/mine-cavern-master.jpg` | Mine cavern | band stage, front view |
 | `refs/band-lineup-b.jpg` | Band line-up B | banjo, accordion, drummer: clothing and heads (drummer keeps a small star badge on his vest) |
 | `refs/band-lineup-a.jpg` | Band line-up A | singer, guitarist, bassist: clothing and heads |
 | `refs/boy-sheet.jpg` | Boy sheet | his look in every flashback shot |
