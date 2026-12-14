@@ -44,16 +44,16 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 
 ## Locations
 
-Approved list (timon, 14 Dec): 1 Main street (master = look test pick B), 2 Church inside, 3 Saloon inside, 4 Canyon road in, 5 Mining camp (flashback, cold blue dawn).
+Approved list (timon, 14 Dec): 1 Main street (master = look test pick B), 2 Church inside, 3 Saloon inside, 4 Canyon road in, 5 Mining camp (flashback, cold blue dawn), 6 Mine cavern inside (band stage; dark, low fog, torches; the same mine as the flashback camp).
 Town states, overview first: (a) golden hour intact, (b) dusk, cracks opening and buildings leaning, (c) dust-storm night collapsed, lit by fires, (d) grey dawn, ruins and dust.
 Main street must stay: two rows of two-story wooden false-front buildings with covered plank boardwalks, the white wooden church with one bell tower at the far end, one long crack down the middle of the street, red canyon walls rising above the roofs on both sides.
 
 ## Band
 
-Status: line-up references in progress (14 Dec 2026). Six skeletons, each a different frontier type (timon: dress B). Full band plays in the middle of the cracked main street (timon: stage A). Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
+Status: line-up references in progress (14 Dec 2026). Six skeletons, each a different frontier type (timon: dress B). Full band plays mostly inside the mine from his youth (timon, 14 Dec, replaces the main street stage): a dark, huge mine cavern, fog low to the ground, lit by torches. Keep it big and cinematic, not a cramped tunnel. Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
 
 - **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
-- **Stage:** main street, middle of the street on the crack. Gear and light state to set when the song map plan is made.
+- **Stage:** the mine cavern (location 6). Gear positions set on the stage plate.
 
 Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apocalyptic wasteland, road-warrior vibe; masks and cool attributes welcome. Never name a film or franchise in prompts.
 
