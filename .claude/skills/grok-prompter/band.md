@@ -126,7 +126,7 @@ The band master and the first band images are numbered B1, B2 and so on. Once th
 Focus edit template:
 
 ```
-Focus on the [member] playing [his instrument with its count, e.g. the five-string banjo] with passion, [one pose detail], sharp and frozen with no motion blur. [Who else is visible from this angle, softly out of focus, or "Only the [member] is in the frame".] Keep his skull smooth and clean, and keep his clothes, the instrument, the room and the light as they are.
+Focus on the [member] playing [his instrument with its count, e.g. the five-string banjo] with passion, [one pose detail], sharp and frozen with no motion blur. [Who else is visible from this angle, softly out of focus, or "Only the [member] is in the frame".] Keep his clothes, the instrument, the room and the light as they are.
 ```
 
 **A new story state means a new band master.** When the story changes the stage (the ballroom burns, the morning after), make the empty stage in that state first, then edit the band master into it ("the band burned and covered in ash"). Every band shot in that part of the song is then a focus edit of that new master.
