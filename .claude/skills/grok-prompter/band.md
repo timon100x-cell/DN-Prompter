@@ -35,7 +35,9 @@ Skeletons have no faces, so members are told apart only by what is on and around
 - one color accent from the video's palette
 - build (tall and narrow, broad, short)
 
-Their instrument does the rest. Propose these differences yourself in the summary after the questions and let Tim adjust.
+Their instrument does the rest.
+
+Faces do not have to show (Tim, 14 Dec 2026). Members may hide their skulls completely behind masks, helmets or wraps; bone hands are enough to show they are skeletons. Do not assume every skull must be visible, and ask Tim which members, if any, show their face. Don't show bare ribcages by default either: in I'm an Earthquake only the singer shows his ribs. Propose these differences yourself in the summary after the questions and let Tim adjust.
 
 ## What goes into the bible
 
@@ -72,6 +74,9 @@ Create a character sheet of only the [second] figure from the left, alone, on th
 If Grok cannot isolate one figure, ask Tim to crop that member out of the line-up and use the crop as the source for the sheet. Check each sheet with the checklist in `characters.md`.
 
 ### 3. Instruments
+
+Optional. Tim (14 Dec 2026): no need to generate the instruments separately; small differences between shots are fine. Skip this step unless he asks or an instrument keeps coming out wrong. Write the instruments with their counts in the band master prompt instead.
+
 
 One clean image per different instrument, alone on the plain light grey background, whole instrument in frame, counts stated. The drum kit is one image. For instruments built in an unusual material, describe how they were built (see Lessons in `grok-rules.md`).
 
