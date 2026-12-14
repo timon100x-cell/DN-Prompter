@@ -70,6 +70,8 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/main-street-cracking.jpg` | Main street, cracking (dusk) | state (b) overview: wide chasm down the street, right buildings sagging |
+| `refs/main-street-dusk.jpg` | Main street, dusk | dusk, intact, lamps lit; built from look test image A (signs Miner's Supply, Silver Spur Saloon) |
 | `refs/band-master.jpg` | Band master | every band shot is a focus edit of this |
 | `refs/mine-cavern-master.jpg` | Mine cavern | band stage, front view |
 | `refs/band-lineup-b.jpg` | Band line-up B | banjo, accordion, drummer: clothing and heads (drummer keeps a small star badge on his vest) |
