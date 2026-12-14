@@ -55,14 +55,16 @@ Status: line-up references in progress (14 Dec 2026). Six skeletons, each a diff
 - **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
 - **Stage:** main street, middle of the street on the crack. Gear and light state to set when the song map plan is made.
 
+Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apocalyptic wasteland, road-warrior vibe; masks and cool attributes welcome. Never name a film or franchise in prompts.
+
 | Member | Member block | Instrument | Hand | Line-up |
 | --- | --- | --- | --- | --- |
-| Singer, the preacher | tall and narrow, flat-brimmed black preacher hat, long black frock coat buttoned to the throat, white clerical collar | microphone | | A, left |
-| Guitarist, the gambler | narrow, black bowler hat, burgundy brocade vest over bare ribs with no shirt, black sleeve garters on the bare arm bones, gold watch chain | six-string electric guitar | right | A, middle |
-| Bassist, the blacksmith | broad and heavy-boned, bare skull, heavy scorched brown leather apron over the bare ribcage, thick leather wrist cuffs | four-string bass guitar | right | A, right |
-| Banjo, the gold miner | short, battered grey slouch hat, faded orange flannel shirt with rolled sleeves, patched canvas trousers, suspenders | five-string banjo | right | B, left |
-| Accordion, the undertaker | tall, black stovepipe hat, long charcoal-grey tailcoat, black gloves | accordion | | B, middle |
-| Drummer, the railroad worker | broad shoulders, blue-and-white striped engineer cap, striped blue denim overalls over bare ribs | drum kit | | B, right |
+| Singer | tall, long wild black hair, round black welding goggles over the eye sockets, cropped black leather biker jacket with silver spikes on both shoulders, bare ribs, black leather trousers, chains around the waist | microphone | | A, left |
+| Guitarist | narrow, tall dusty-red horsehair mohawk crest on the bare skull, rusted iron jaw mask bolted over the lower jaw, sleeveless burgundy leather vest over bare ribs, studded leather arm guards | six-string electric guitar | right | A, middle |
+| Bassist | broad and heavy-boned, dented chrome motorcycle helmet with two short horns, one spiked rusted-steel plate on his left shoulder, two heavy chains crossed over the bare ribs | four-string bass guitar | right | A, right |
+| Banjo | short, dusty wide-brimmed hat ringed with bottle caps, brass sand goggles resting on the brim, faded orange desert scarf around the neck, cut-off denim vest covered in patches | five-string banjo | right | B, left |
+| Accordion | tall, black stovepipe hat with welded steel spikes around the brim, plain white porcelain mask over the upper half of the skull with two eye holes, long tattered charcoal leather coat, black gloves | accordion | | B, middle |
+| Drummer | broad shoulders, black leather gas mask with round brass eyepieces strapped over the skull, sleeveless, shoulder pads cut from black tire rubber, leather straps across the bare ribs | drum kit | | B, right |
 
 ## Reference images
 
