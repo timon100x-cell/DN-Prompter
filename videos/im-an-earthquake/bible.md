@@ -60,8 +60,8 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 | Member | Member block | Instrument | Hand | Line-up |
 | --- | --- | --- | --- | --- |
 | Singer | tall, long wild black hair, round black welding goggles over the eye sockets, cropped black leather biker jacket with silver spikes on both shoulders, bare ribs, black leather trousers, chains around the waist | microphone | | A, left |
-| Guitarist | narrow, tall dusty-red horsehair mohawk crest on the bare skull, a rusted iron mask bolted over the lower half of his skull with the eye sockets showing above it (as in the approved line-up A draft), long burgundy leather coat buttoned closed up to the collar, studded leather arm guards | six-string electric guitar | right | A, middle |
-| Bassist | broad, deep black leather hood pulled low, a riveted dark steel face plate with one horizontal eye slit filling the opening of the hood, a long black leather coat closed to the throat, one rusted chain wrapped around the left forearm (first helmet design rejected by timon as weird, 14 Dec) | four-string bass guitar | right | A, right |
+| Guitarist | narrow, full rusted dark-red metal helmet mask covering the whole head with two angled eye slits, a tall dark-red horsehair mohawk crest on top, long burgundy leather coat closed with metal clasps down the front, studded leather arm guards | six-string electric guitar | right | A, middle |
+| Bassist | broad, deep black leather hood, a closed dark steel helm face with one narrow eye slit inside the hood, long black leather coat buttoned closed to the boots, a rusted chain wrapped around the left forearm | four-string bass guitar | right | A, right |
 | Banjo | short, dusty wide-brimmed hat ringed with bottle caps, brass sand goggles, faded orange desert scarf wrapped over the face up to the eyes, the sand goggles pulled down over the eyes, a faded grey long-sleeved shirt buttoned closed under a cut-off denim vest covered in patches | five-string banjo | right | B, left |
 | Accordion | tall, black stovepipe hat with welded steel spikes around the brim, plain white porcelain mask covering the whole face with two small eye holes, long tattered charcoal leather coat buttoned closed to the throat, black gloves | accordion | | B, middle |
 | Drummer | broad shoulders, black leather gas mask with round brass eyepieces strapped over the skull, a sleeveless black leather vest zipped closed over the whole torso, shoulder pads cut from black tire rubber | drum kit | | B, right |
@@ -70,6 +70,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/band-lineup-a.jpg` | Band line-up A | singer, guitarist, bassist: clothing and heads |
 | `refs/boy-sheet.jpg` | Boy sheet | his look in every flashback shot |
 | `refs/boy-source.jpg` | Boy source | front view for the sheet |
 | `refs/cowboy-dust-sheet.jpg` | Cowboy sheet | his look in every shot |
