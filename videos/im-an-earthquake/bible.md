@@ -64,7 +64,7 @@ Style (timon, 14 Dec, replaces the frontier types): rock stars with a post-apoca
 | Bassist | broad, deep black leather hood, a closed dark steel helm face with one narrow eye slit inside the hood, long black leather coat buttoned closed to the boots, a rusted chain wrapped around the left forearm | four-string bass guitar | right | A, right |
 | Banjo | short, dusty wide-brimmed hat ringed with bottle caps, brass sand goggles, faded orange desert scarf wrapped over the face up to the eyes, the sand goggles pulled down over the eyes, a faded grey long-sleeved shirt buttoned closed under a cut-off denim vest covered in patches | five-string banjo | right | B, left |
 | Accordion | tall, black stovepipe hat with welded steel spikes around the brim, plain white porcelain mask covering the whole face with two small eye holes, long tattered charcoal leather coat buttoned closed to the throat, black gloves | accordion | | B, middle |
-| Drummer | broad shoulders, black leather gas mask with round brass eyepieces strapped over the skull, a sleeveless black leather vest zipped closed over the whole torso, shoulder pads cut from black tire rubber | drum kit | | B, right |
+| Drummer | broad shoulders, black leather gas mask with round brass eyepieces strapped over the skull, a sleeveless black leather vest zipped closed over the whole torso, shoulder pads cut from black tire rubber, rusted barbed wire wound along both bare bone arms | drum kit | | B, right |
 
 ## Reference images
 
