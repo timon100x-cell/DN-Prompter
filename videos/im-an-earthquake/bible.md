@@ -33,9 +33,13 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 - **Never:** fox tail (tried, timon said no), any gun; the holster stays empty (timon, 14 Dec).
 - **Source:** `refs/cowboy-dust-source.jpg` approved 14 Dec 2026. Sheet: `refs/cowboy-dust-sheet.jpg` approved 14 Dec 2026.
 
-### The boy
+### The boy (young cowboy, verse 2 flashback only)
 
-To do.
+- **Identity block:** `A thin human boy of about ten with a sunburned, dirt-smudged face, hollow cheeks, hard grey eyes, short matted dark-brown hair and a small pale scar through his left eyebrow.`
+- **Outfit block:** `He wears an oversized torn off-white work shirt with rolled sleeves, frayed brown suspenders, patched brown trousers cut off at the shins, bare dirty feet, and a faded rust-red bandana knotted around his neck.`
+- **Short anchor:** `the thin barefoot boy in his oversized torn shirt, suspenders and rust-red bandana`
+- **Link to the cowboy:** the same rust-red bandana.
+- **Source:** to do.
 
 ## Locations
 
