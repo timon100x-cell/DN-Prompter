@@ -50,7 +50,7 @@ Main street must stay: two rows of two-story wooden false-front buildings with c
 
 ## Band
 
-Status: line-ups A and B approved 14 Dec 2026; instruments regular, weathered and dusty (timon), prompts in band-instruments.md; next mine cavern, instruments, stage plate, band master. Six skeletons, each a different frontier type (timon: dress B). Full band plays mostly inside the mine from his youth (timon, 14 Dec, replaces the main street stage): a dark, huge mine cavern, fog low to the ground, lit by torches. Keep it big and cinematic, not a cramped tunnel. Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
+Status: line-ups A and B approved 14 Dec 2026; instruments regular, weathered and dusty, no separate instrument images (timon); next mine cavern, instruments, stage plate, band master. Six skeletons, each a different frontier type (timon: dress B). Full band plays mostly inside the mine from his youth (timon, 14 Dec, replaces the main street stage): a dark, huge mine cavern, fog low to the ground, lit by torches. Keep it big and cinematic, not a cramped tunnel. Intro (0:00-0:11): the accordion player alone on a chair on a front porch on main street, town intact, golden hour.
 
 - **Band identity line:** `a skeleton with a smooth, intact, weathered bone-white skull and empty dark eye sockets`
 - **Stage:** the mine cavern (location 6). Gear positions set on the stage plate.

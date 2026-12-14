@@ -75,6 +75,9 @@ If Grok cannot isolate one figure, ask Tim to crop that member out of the line-u
 
 ### 3. Instruments
 
+Optional. Tim (14 Dec 2026): no need to generate the instruments separately; small differences between shots are fine. Skip this step unless he asks or an instrument keeps coming out wrong. Write the instruments with their counts in the band master prompt instead.
+
+
 One clean image per different instrument, alone on the plain light grey background, whole instrument in frame, counts stated. The drum kit is one image. For instruments built in an unusual material, describe how they were built (see Lessons in `grok-rules.md`).
 
 ### 4. Stage plate
