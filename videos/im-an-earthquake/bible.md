@@ -39,7 +39,8 @@ Style pick: `refs/style-pick` (not attached to shots by default)
 - **Outfit block:** `He wears an oversized torn off-white work shirt with rolled sleeves, frayed brown suspenders, patched brown trousers cut off at the shins, bare dirty feet, and a faded rust-red bandana knotted around his neck.`
 - **Short anchor:** `the thin barefoot boy in his oversized torn shirt, suspenders and rust-red bandana`
 - **Link to the cowboy:** the same rust-red bandana.
-- **Source:** to do.
+- **Note:** in the approved source the eyebrow scar is a fresh reddish cut with a thin scratch down his left cheek, and the shirt fits only loosely; timon kept it like that (14 Dec).
+- **Source:** `refs/boy-source.jpg` approved 14 Dec 2026. Sheet: to do.
 
 ## Locations
 
@@ -53,6 +54,7 @@ Status: not started (questions to ask).
 
 | File | Plain name | What it is for |
 | --- | --- | --- |
+| `refs/boy-source.jpg` | Boy source | front view for the sheet |
 | `refs/cowboy-dust-sheet.jpg` | Cowboy sheet | his look in every shot |
 | `refs/cowboy-dust-source.jpg` | Cowboy source | front view for the sheet |
 | `refs/style-pick.jpg` | Look test pick | the locked look (16mm); also the main street at golden hour |
